@@ -13,7 +13,7 @@ and append the numbers to the results table at the end.
 ## Setup
 
 ```sh
-cd furrow-test
+cd furrow-usage-example
 git rev-parse --short HEAD        # the board state the run measured
 furrow version                    # the furrow the run measured
 furrow sync && furrow brief       # the session-start read, exactly as CLAUDE.md prescribes
@@ -188,6 +188,8 @@ the totals, and the 21 gaps it filed are the first members of `e-axjj`.
 Every later run keeps its logs under `docs/drills/runs/`. Counts are
 comparable only within one protocol — the 2026-09-24 run is the first
 under this file, and its 75 is the baseline later runs are read against.
+A log that names `akira-toriyama/furrow-test` means this repository: that
+was its name until 2026-12-12, and GitHub redirects it here.
 
 The board state a run measured is the `.furrow/` tree at the commit in the
 `board` column; no tag is kept, the hash is the reference. A run on a

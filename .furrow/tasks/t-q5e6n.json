@@ -12,7 +12,7 @@
     "venue-selection"
   ],
   "repos": [
-    "akira-toriyama/furrow-test"
+    "akira-toriyama/furrow-usage-example"
   ],
   "deps": [
     "t-8yac1"
@@ -43,7 +43,7 @@
     }
   ],
   "created": "2026-09-25T08:42:18Z",
-  "updated": "2026-09-28T09:48:17Z",
+  "updated": "2026-12-12T13:37:59Z",
   "closed": null,
   "reviewed": null,
   "body": "bodies/t-q5e6n.md",

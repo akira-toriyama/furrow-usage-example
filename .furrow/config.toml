@@ -23,7 +23,7 @@
 # only: this file is committed and shared, so "auto" is refused (a derived repo
 # would differ per checkout, which is the cwd-dependence this key removes).
 # default_repo = "owner/repo"
-default_repo = "akira-toriyama/furrow-test"
+default_repo = "akira-toriyama/furrow-usage-example"
 
 [lanes]
 # The status enum AND the top->bottom sort rank. Mirrors GitHub Projects #5.

@@ -1,4 +1,4 @@
-# furrow-test
+# furrow-usage-example
 
 A [furrow](https://github.com/akira-toriyama/furrow) board at working
 scale, kept so a Claude Code session can read a real one instead of a
@@ -31,7 +31,7 @@ waits, and a recurring task. The dinner is fictional; the board is not.
 The store is repo-local, so discovery needs no configuration:
 
 ```sh
-cd furrow-test
+cd furrow-usage-example
 furrow sync && furrow brief
 ```
 
@@ -45,3 +45,14 @@ A gap in furrow found while driving this board is filed against furrow on
 the private `akira-toriyama/projects` board, under epic `e-axjj`, never as
 a task here: this board carries only the restaurant, so that a session
 reading it sees one project, not two.
+
+## Files that are not part of the example
+
+`.github/`, `docs/commit-convention.md` and `glyph.toml` are not part of
+the example. The `akira-toriyama` account distributes the first two to
+every repository it owns, and `glyph.toml` configures the commit lint that
+a workflow under `.github/` runs. Adopting furrow needs none of them:
+`furrow init` writes the `.furrow/` directory and nothing outside it. One
+of the workflows, `.github/workflows/task-status.yml`, calls furrow's
+reusable workflow, and the board it updates is `akira-toriyama/projects`,
+never this one.

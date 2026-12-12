@@ -10,7 +10,7 @@
     "recurring"
   ],
   "repos": [
-    "akira-toriyama/furrow-test"
+    "akira-toriyama/furrow-usage-example"
   ],
   "deps": [
     "t-x1fwz"
@@ -35,7 +35,7 @@
     }
   ],
   "created": "2026-09-25T08:42:18Z",
-  "updated": "2026-09-25T08:42:18Z",
+  "updated": "2026-12-12T13:37:59Z",
   "closed": null,
   "reviewed": null,
   "body": "bodies/t-pmnx3.md",

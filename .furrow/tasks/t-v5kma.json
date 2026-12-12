@@ -10,7 +10,7 @@
     "scheduling"
   ],
   "repos": [
-    "akira-toriyama/furrow-test"
+    "akira-toriyama/furrow-usage-example"
   ],
   "deps": [],
   "refs": [],
@@ -29,7 +29,7 @@
     }
   ],
   "created": "2026-09-25T08:42:18Z",
-  "updated": "2026-09-25T08:42:18Z",
+  "updated": "2026-12-12T13:37:59Z",
   "closed": "2026-09-25T08:42:18Z",
   "reviewed": null,
   "body": "bodies/t-v5kma.md",
