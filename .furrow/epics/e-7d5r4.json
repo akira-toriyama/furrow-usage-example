@@ -8,13 +8,13 @@
     "menu"
   ],
   "repos": [
-    "akira-toriyama/furrow-test"
+    "akira-toriyama/furrow-usage-example"
   ],
   "meta": {
     "slug": "menu"
   },
   "created": "2026-09-25T08:42:18Z",
-  "updated": "2026-09-25T08:42:18Z",
+  "updated": "2026-12-12T13:38:00Z",
   "closed": null,
   "body": "bodies/e-7d5r4.md",
   "deps": [

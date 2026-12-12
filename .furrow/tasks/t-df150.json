@@ -10,7 +10,7 @@
     "photos"
   ],
   "repos": [
-    "akira-toriyama/furrow-test"
+    "akira-toriyama/furrow-usage-example"
   ],
   "deps": [
     "t-ww1dq"
@@ -31,7 +31,7 @@
     }
   ],
   "created": "2026-09-25T08:42:18Z",
-  "updated": "2026-09-28T09:48:17Z",
+  "updated": "2026-12-12T13:37:59Z",
   "closed": null,
   "reviewed": null,
   "body": "bodies/t-df150.md",

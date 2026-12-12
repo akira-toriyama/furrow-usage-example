@@ -8,13 +8,13 @@
     "prep"
   ],
   "repos": [
-    "akira-toriyama/furrow-test"
+    "akira-toriyama/furrow-usage-example"
   ],
   "meta": {
     "slug": "prep"
   },
   "created": "2026-09-25T08:42:18Z",
-  "updated": "2026-09-25T08:42:18Z",
+  "updated": "2026-12-12T13:38:00Z",
   "closed": null,
   "body": "bodies/e-30t1m.md",
   "deps": [
