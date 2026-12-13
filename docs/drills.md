@@ -4,8 +4,9 @@ This board exists to be read by a Claude Code session that has no prior
 context. The drills below measure that directly: each one hands a fresh
 session a realistic request, forbids every write, and records where the
 session hesitated. The hesitation count is the board's usability score, and
-every gap that furrow itself could close is filed against furrow (epic
-`e-axjj` on the `akira-toriyama/projects` board).
+every gap that furrow itself could close is filed against furrow on the
+`akira-toriyama/projects` board. The README's "Where findings go" says
+where on that board.
 
 Run them again after any change to furrow or to this board's conventions,
 and append the numbers to the results table at the end.
@@ -184,10 +185,11 @@ pushes past a fixed deadline no task owns, leaving a `due-inversion` nothing in
 the board will ever clear.
 
 The 2026-09-15 run predates this file: its four logs were not kept, only
-the totals, and the 21 gaps it filed are the first members of `e-axjj`.
-Every later run keeps its logs under `docs/drills/runs/`. Counts are
-comparable only within one protocol — the 2026-09-24 run is the first
-under this file, and its 75 is the baseline later runs are read against.
+the totals, and the 21 gaps it filed are the first members of epic
+`e-axjj` on the `akira-toriyama/projects` board. Every later run keeps its
+logs under `docs/drills/runs/`. Counts are comparable only within one
+protocol — the 2026-09-24 run is the first under this file, and its 75 is
+the baseline later runs are read against.
 A log that names `akira-toriyama/furrow-test` means this repository: that
 was its name until 2026-12-12, and GitHub redirects it here.
 
