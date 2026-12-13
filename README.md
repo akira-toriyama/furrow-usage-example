@@ -41,10 +41,11 @@ rules lint cannot express, one line each. Every command's contract is
 
 ## Where findings go
 
-A gap in furrow found while driving this board is filed against furrow on
-the private `akira-toriyama/projects` board, under epic `e-axjj`, never as
-a task here: this board carries only the restaurant, so that a session
-reading it sees one project, not two.
+A gap in furrow found while driving this board is filed on the private
+`akira-toriyama/projects` board as a task whose repo is
+`akira-toriyama/furrow`. Such a gap is never filed as a task here: this
+board carries only the restaurant, so that a session reading it sees one
+project, not two.
 
 ## Files that are not part of the example
 
