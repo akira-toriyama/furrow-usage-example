@@ -260,7 +260,7 @@ fire 69 times on a board whose graph is right, and orient spent three
 `dep --list` reads on the sentence. Second, furrow: a relative due shift
 (the fourth reschedule in a row to type 78 absolute stamps, this time
 converted by hand from the UTC instants `ls --json` prints), a due that is
-promised to a third party and must not move with the event, a dependency
+promised to a third party and must not move with the event. Also on furrow's side: a dependency
 edge that carries no reason (the "dependencies that ran through B" clause
 resolved to zero edges, because B lived only in prose), `revisit`'s text
 table printing no signal (third run; `dep_done` read as "all deps done"
@@ -280,10 +280,10 @@ on it — that stays a content fix and no lint, by the earlier decision that a
 close settles the task, not its checklist.
 
 The fifth run is the first delta measured after a rule fix rather than a
-content fix, and it sits on a rebuilt `.furrow/` tree: the seed was
+content fix, and it sits on a rebuilt `.furrow/` tree. The seed was
 regenerated (`0b52fa7`, so no id survives from the fourth run's rows),
 CLAUDE.md grew from 39 to 77 lines with the eight rule holes the third and
-fourth runs both hit folded into its ten existing bullets, the C cutoff
+fourth runs both hit folded into its ten existing bullets. The C cutoff
 became a condition ("only while two candidates remain"), the four done
 tasks' rows were ticked (17 of the board's 372, from 0), each copy under
 `notes/` now says which of its lines its source lacks, and furrow moved from
@@ -345,26 +345,26 @@ became 99 and every drill answered `could_act_confidently: true` —
 reschedule for the first time, because the `固定` lines name the exceptions
 the fifth run had to guess and "a done task's title, due and 結果 stay"
 settles the guest poll. Of the fifth run's twelve top-three rows none
-returns as a rule the board lacks: orient's tie-break did not stop the
+returns as a rule the board lacks. In orient, the tie-break did not stop the
 session (the pick was forced), its two-question criterion now stops it one
 hop later (the receiver's five questions are a slash-separated string that
 has to parse to exactly five, and a 宗教・信条 question the body demands has
-no slot among them), and the promotion is executed as written; unblock's
+no slot among them), and the promotion is executed as written. In unblock, the
 partial-answer collision and its yes/no cells read "already prose";
-invalidate's cutoff reversal is caught (the chase task now carries
-`cand-b`, so the completion check reaches it); reschedule's external dates
-are the `固定` lines. What rose instead is a class the fifth run barely
+in invalidate, the cutoff reversal is caught (the chase task now carries
+`cand-b`, so the completion check reaches it); in reschedule, the external
+dates are the `固定` lines. What rose instead is a class the fifth run barely
 had: rows whose remedy column says the rule was already there and the stop
 was finding it — 15 rows against 3, eleven of them in unblock — the cost of
 a 104-line rulebook read under a request, and the reason the next change
 to this file should be its shape, not more lines. Four questions the new
-lines opened: whether a label on a done task is a rewrite (labels and refs
-are not history; the drop's own check needs the label off); whether the
+lines opened. First, whether a label on a done task is a rewrite (labels and refs
+are not history; the drop's own check needs the label off). Second, whether the
 運用 line for a dropped candidate's row covers the tables that put
 candidates in columns (the column stays, the reason goes into 基本情報's
-状態 cell, a table without one gets a dated line); whether `固定` is a
+状態 cell, a table without one gets a dated line). Third, whether `固定` is a
 marker or a verb (12 of the 16 hits are the verb — the marker is a line
-beginning `固定:`); and whether a lapsed repeat's "due is not pushed"
+beginning `固定:`). Fourth, whether a lapsed repeat's "due is not pushed"
 survives a reschedule that moves every derived due (it does; the series'
 `UNTIL` moves). Those, and the two-run items this run produced (the
 operator's "dispose" is the in-place rewrite; a withdrawal is not a 落選; a
