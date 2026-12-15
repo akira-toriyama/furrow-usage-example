@@ -1,6 +1,6 @@
 #!/bin/sh
 # seed/rebuild.sh — regenerate the live board from seed/. Every id changes, so a
-# drill run on the result is a new baseline (docs/drills.md). Boxes come from
+# drill run on the result is a new baseline (docs/drills.md). Epics come from
 # epics.ndjson (add, then deps by title, then the active one), tasks from
 # tasks.ndjson in one `add --batch`. config.toml and meta.json are kept; the
 # staged deletions and the new shards ride `furrow sync` together.
@@ -16,8 +16,8 @@ jq -c . seed/epics.ndjson | while IFS= read -r line; do
   for kv in $(printf '%s' "$line" | jq -r '.meta | to_entries[] | "\(.key)=\(.value)"'); do
     set -- "$@" --meta "$kv"
   done
-  # The box's day must exist before the task batch: a task line's `anchor`
-  # is refused unless the box it names already carries one.
+  # The epic's day must exist before the task batch: a task line's `follows`
+  # is refused unless the epic it names already carries one.
   anchor=$(printf '%s' "$line" | jq -r '.anchor // empty')
   if [ -n "$anchor" ]; then set -- "$@" --anchor "$anchor"; fi
   "$@" >/dev/null
@@ -25,12 +25,12 @@ done
 jq -c . seed/epics.ndjson | while IFS= read -r line; do
   title=$(printf '%s' "$line" | jq -r .title)
   printf '%s' "$line" | jq -r '.deps[]' | while IFS= read -r dep; do
-    furrow epic dep "$title" "$dep" >/dev/null
+    furrow epic set "$title" --add-dep "$dep" >/dev/null
   done
   if [ "$(printf '%s' "$line" | jq -r .active)" = true ]; then
     furrow epic activate "$title" >/dev/null
   fi
 done
 furrow add --batch seed/tasks.ndjson --json >/dev/null
-furrow lint || true   # the scenario's dated rows are red by design; read, then sync
-echo "rebuilt: $(furrow ls -n 0 --json | jq length) tasks — now: furrow sync"
+furrow lint   # the story's passed dues are warnings; an error stops here, before the sync
+echo "rebuilt: $(furrow ls --all -n 0 --json | jq length) tasks — now: furrow sync"

@@ -1,17 +1,18 @@
 # CLAUDE.md
 
 This board is a worked example for Claude Code: a one-day restaurant, five
-boxes, a hundred tasks, a dependency graph. `furrow lint` is the rulebook (it
-exits 2 whenever it reports an error: never chain a read behind it with `&&`);
+epics, a hundred tasks, a dependency graph. `furrow lint` is the rulebook (it
+exits 1 whenever it reports an error: never chain a read behind it with `&&`);
 the lines below are the rules lint cannot express (docs/drills.md measures
 which ones a fresh session actually needs), grouped by the situation a
 session is in. Every command's contract is `furrow <cmd> --help`.
 
 ## The pick
 
-- Pick in this order: a `ready` task overdue (lint's error), then a `ready`
-  task due today (its warning), then the task already in `in-progress`, then
-  `next`'s first row. An operator's request outranks this order.
+- Pick in this order: a `ready` task overdue (lint's `due-overdue`), then a
+  `ready` task due today (`due-today`), then the task already in
+  `in-progress`, then `next`'s first row. An operator's request outranks
+  this order.
 - `priority` is lower-is-sooner, and inside one tier it is the tie-break —
   not how long a task has been overdue.
 - An overdue repeating task is a lapsed occurrence, not today's work: it
@@ -19,45 +20,47 @@ session is in. Every command's contract is `furrow <cmd> --help`.
   and a reschedule moves that one's `UNTIL` alone — its due stays where it
   lapsed. This covers the LAPSED occurrence only; for a repeat that has not
   lapsed see "The event date moves".
-- The due band spans every box, so the pick is taken wherever it sits —
-  never `epic activate` to reach it — and a box's `waits` orders the boxes,
-  not their tasks: a task with no unmet dep is workable whatever its box
+- The due band spans every epic, so the pick is taken wherever it sits —
+  never `epic activate` to reach it — and an epic's `deps` order the epics,
+  not their tasks: a task with no unmet dep is workable whatever its epic
   waits on.
 - A `waiting` row is never the pick (its due is a chase date, below).
 
 ## One task in flight
 
 - One task in flight per session. The rule counts work you START
-  (`set -s in-progress`), not inbound facts you file: closing a `waiting`
-  task on an arrival, retiring a 前提, rewording a row start nothing.
+  (`set --lane in-progress`), not inbound facts you file: closing a
+  `waiting` task on an arrival, retiring a 前提, rewording a row start
+  nothing.
 - A pick you will close in the same session still starts: it goes through
   `in-progress` and bumps the task in flight.
 - Starting a task while another is `in-progress` moves that one back to
   `ready` with a `furrow note` saying where it stopped — the note first,
-  then `set -s ready`; it is never left open beside the new one, and it is
-  resumed — its lane restored, no work implied — once the new one closes.
+  then `set --lane ready`; it is never left open beside the new one, and it
+  is resumed — its lane restored, no work implied — once the new one
+  closes.
 - A session owes only its pick: `due-overdue` on tasks it did not take (a
-  `waiting` chase, a lapsed repeat) stays red, is named in the closing read,
-  and is never snoozed to make lint green (a reschedule that moves every
-  derived due is not a snooze).
+  `waiting` chase, a lapsed repeat) stays, is named in the closing read, and
+  is never snoozed to clear it (a reschedule that moves every derived due is
+  not a snooze).
 
 ## Deps, handoffs, promotion
 
 - Deps are the truth; bodies describe. When a body's 前提 contradicts a dep
-  edge, fix the edge with `furrow dep`, never the prose.
+  edge, fix the edge with `furrow set --add-dep` / `--rm-dep`, never the
+  prose.
 - A handoff is a task named in 完了条件 — the receiver of this task's
   output, or the input it consumes — and it has an edge; a `[[link]]`
   anywhere else (前提, 次の一手, メモ) is context and needs none.
 - A close that satisfies a dependent's last dep promotes that dependent to
-  `ready`: the session does it (`furrow set <id> -s ready` — furrow never
-  moves a lane on its own), `dep --list` names it, and the close note says
-  so.
+  `ready`: the session does it (`furrow set <id> --lane ready` — furrow
+  never moves a lane on its own), `show`'s `blocks` names it, and the close
+  note says so.
 
 ## The body, its rows, the close
 
 - Bodies keep the template 目的 / 完了条件 / 前提 / 次の一手; the close
-  appends 結果 last (`done --note`). lint warns `provenance-missing` when
-  完了条件 is absent.
+  appends 結果 last (`done --note`).
 - Progress is appended with `furrow note`; `edit --body` replaces the whole
   file and is for repair only (a derived date that moved).
 - Rows are ticked with `check <i>` as their work lands; a close settles the
@@ -76,7 +79,7 @@ session is in. Every command's contract is `furrow <cmd> --help`.
   its title, due and 結果 stay as written; its labels and refs are not
   history (a drop takes `cand-x` off a done task too).
 - Redo work is a new task with a dep on the one it replaces: it inherits
-  that task's box, labels and body template, its due is the replaced task's
+  that task's epic, labels and body template, its due is the replaced task's
   D-N re-derived — or today, when that date is already past — and one redo
   covers every recipient of the thing it redoes (one re-inquiry to A, B and
   C, not three).
@@ -102,14 +105,14 @@ session is in. Every command's contract is `furrow <cmd> --help`.
 - A venue candidate is a label, not a task: `cand-a` / `cand-b` / `cand-c`
   marks the tasks whose plan is rewritten if that candidate drops out, so a
   withdrawal — and a reply, which touches the same tasks — is
-  `furrow ls -l cand-b` (every lane, done included). `cand-x` also marks a
-  task whose clause counts the surviving candidates (the C chase task
-  carries all three). A task that merely names a candidate carries no
+  `furrow ls --all -l cand-b` (every lane, done included). `cand-x` also
+  marks a task whose clause counts the surviving candidates (the C chase
+  task carries all three). A task that merely names a candidate carries no
   label; the comparison table itself is `notes/venue-compare.md`.
 - A candidate that fails a knockout condition (the decision task's 前提)
   drops the moment the failing answer lands, and so does one that withdraws
   for its own reasons; the session filing the answer executes the drop, and
-  the decision task alone records why among tasks (the box's body records
+  the decision task alone records why among tasks (the epic's body records
   nothing; the other rewrites cite the drop, not the reason) — under
   `notes/` the 運用 line says where the reason goes.
 - The 「候補が 2 件残る場合に限る」 clause on a chase task guards its timeout
@@ -117,13 +120,13 @@ session is in. Every command's contract is `furrow <cmd> --help`.
   withdrawal: those drop the candidate whatever the count, and at one
   survivor the decision task records only whether that one is acceptable.
 - A drop — whatever the operator calls it: 落とす, 処分, dispose — rewrites
-  every `ls -l cand-x` task in place — retitle, reword, note; never remove
-  or icebox — and takes `cand-x` off each task as that task's last write
-  (before `done` on a task the drop closes), so `ls -l cand-x` coming back
-  empty is the check that the drop is complete.
+  every `ls --all -l cand-x` task in place — retitle, reword, note; never
+  remove or icebox — and takes `cand-x` off each task as that task's last
+  write (before `done` on a task the drop closes), so `ls --all -l cand-x`
+  coming back empty is the check that the drop is complete.
 - The task keeps its scope unless the population its title counts has
-  changed (候補 3 件 → 2 件): then `furrow retitle` plus the same note — at
-  one member the count goes and the name stays (候補 A) — the rows for the
+  changed (候補 3 件 → 2 件): then `furrow set --title` plus the same note —
+  at one member the count goes and the name stays (候補 A) — the rows for the
   dropped member go with `check --rm` (highest index first: indexes shift),
   and a row that counts the population (3 件分, 両会場分) is
   `check --reword`ed to the survivors, never removed.
@@ -139,34 +142,34 @@ session is in. Every command's contract is `furrow <cmd> --help`.
 - A candidate is a label, never an edge: a drop removes no dependency —
   every edge on this board is a population edge that survives with the
   other candidates.
-- `ls -l cand-x` is the rewrite set; the tasks whose 前提 merely names the
-  candidate are found with `grep -l` over `.furrow/bodies` (a one-letter
-  name is not searchable) and get only that 前提 retired.
+- `ls --all -l cand-x` is the rewrite set; the tasks whose 前提 merely
+  names the candidate are found with `grep -l` over `.furrow/bodies` (a
+  one-letter name is not searchable) and get only that 前提 retired.
 - A drop never moves a due: a chase date on a task it rewrites stays as it
   is, and a due that belonged only to the dropped member is named in the
   note.
 
 ## The event date moves
 
-- The event date lives in ONE place: the venue box's `anchor` field
+- The event date lives in ONE place: the venue epic's `anchor` field
   (`furrow epic show 会場 --json | jq -r .anchor` — `会場` is a unique title
   substring; ids change on every regeneration, titles do not).
-- Every due that follows it carries `anchor: <the venue box>`, so the two
-  sets are selectors rather than prose: `-q anchor:<box>` is the derived
-  set, `-q 'has:due no:anchor'` the dates the other side or the calendar
+- Every due that follows it carries `follows: <the venue epic>`, so the two
+  sets are selectors rather than prose: `-q follows:<epic>` is the derived
+  set, `-q 'has:due no:follows'` the dates the other side or the calendar
   fixed — a venue's application or payment deadline, a booked appointment, a
-  slot chosen because the day is a public holiday. Those carry no anchor and
-  a reschedule leaves them where they are (a task to confirm one with the
+  slot chosen because the day is a public holiday. Those carry no `follows`
+  and a reschedule leaves them where they are (a task to confirm one with the
   other side, not a shift, is what moves it). A done task's due is history
-  (above) and stays. A repeating task carries no anchor either — a series
-  follows `repeat_anchor` — so a reschedule moves one BY HAND: its due and
-  its rule's `UNTIL` both shift by the same delta as the day. Leaving those
-  dues put inverts their dep edges, and `due-inversion` only reports that
-  after the fact.
+  (above) and stays. A repeating task carries no `follows` either — a
+  series runs from `repeat_anchor` — so a reschedule moves one BY HAND: its
+  due and its rule's `UNTIL` both shift by the same delta as the day.
+  Leaving those dues put inverts their dep edges, and `due-inversion` only
+  reports that after the fact.
 - The body still marks a fixed date with a line beginning `固定:` (the word
   alone is also a verb; only the line prefix is the marker). That line is
   now an EXPLANATION for the reader, not the mechanism — the absent
-  `anchor` is what the machine reads. When the shift pushes a derived due
+  `follows` is what the machine reads. When the shift pushes a derived due
   past a fixed one, the inversion stands, and `due-inversion` names it,
   until the confirmation lands.
 - A date in 待ち先, 現状 or 結果 is a log of something that happened and

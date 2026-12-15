@@ -3,7 +3,7 @@
 A [furrow](https://github.com/akira-toriyama/furrow) board at working
 scale, kept so a Claude Code session can read a real one instead of a
 hello-world. The subject is a one-day restaurant — rent a kitchen, seat
-twelve friends, serve five courses on 2026-11-21 — planned as five boxes
+twelve friends, serve five courses on 2026-11-21 — planned as five epics
 that depend on one another (venue → menu → prep → day-of → wrap-up), a
 hundred tasks, 181 dependency edges, dated work, checklists, external
 waits, and a recurring task. The dinner is fictional; the board is not.
@@ -20,8 +20,8 @@ waits, and a recurring task. The dinner is fictional; the board is not.
    lint` reports, and most of the rest on this board's own content — the
    logs name the rows. Read them to see where a real board trips an
    agent, and what removed each trip.
-2. **How a box with a dependency graph is assembled.** The tasks carry
-   `value`, `effort`, `due`, checklists and cross-box deps; building them
+2. **How an epic with a dependency graph is assembled.** The tasks carry
+   `value`, `effort`, `due`, checklists and cross-epic deps; building them
    one `furrow add` at a time took a hand-kept key-to-id table, which is
    why `furrow add --batch` exists. The board's own source file in that
    format is the next measurement (see the results table).
@@ -54,6 +54,6 @@ the example. The `akira-toriyama` account distributes the first two to
 every repository it owns, and `glyph.toml` configures the commit lint that
 a workflow under `.github/` runs. Adopting furrow needs none of them:
 `furrow init` writes the `.furrow/` directory and nothing outside it. One
-of the workflows, `.github/workflows/task-status.yml`, calls furrow's
+of the workflows, `.github/workflows/task-lane.yml`, calls furrow's
 reusable workflow, and the board it updates is `akira-toriyama/projects`,
 never this one.
