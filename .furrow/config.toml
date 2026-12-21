@@ -26,12 +26,12 @@
 default_repo = "akira-toriyama/furrow-usage-example"
 
 [lanes]
-# The status enum AND the top->bottom sort rank. Mirrors GitHub Projects #5.
-# Editing this list is how you rename or reorder statuses. A task whose status
+# The lanes AND their top->bottom sort rank. Mirrors GitHub Projects #5.
+# Editing this list is how you rename or reorder lanes. A task whose lane
 # is not in this list sorts last and is flagged by `furrow lint`.
 # "waiting" is the GTD Waiting-For lane (delegated / blocked on someone else).
 order = ["inbox", "backlog", "in-progress", "ready", "waiting", "done", "icebox"]
-# Lane assigned by `furrow add` when --status is omitted.
+# Lane assigned by `furrow add` when --lane is omitted.
 default = "inbox"
 # Lane `furrow done` moves a task into (and where Closed is stamped).
 done = "done"
@@ -57,14 +57,10 @@ default = 100
 prefix = "t-"
 width = 5 # t-k3m9p
 # Epics get their OWN prefix so an id names its entity kind on sight
-# (e.g. e-k3m9p). Must differ from prefix (furrow falls back to "e-" if not).
+# (e.g. e-k3m9p). Letters, digits and dashes, starting with a letter or digit
+# (a prefix is a filename stem). Must differ from prefix (furrow falls back to
+# a prefix that does differ if not).
 epic_prefix = "e-"
-
-[labels]
-# When true, every task must carry at least one label — `furrow add` rejects a
-# label-less task and `furrow lint` flags one. Handy when labels mean something
-# mandatory (e.g. a central tracker where the label is the owning repo).
-# required = false
 
 [archive]
 # Default window for `furrow archive --older-than` (days; done tasks only).
@@ -80,34 +76,27 @@ older_than_days = 30
 # exit code, so ignoring the last error makes lint exit 0. CLI twins: `--code` /
 # `--exclude-code` / `--severity error` (those reject an unknown code with exit 2).
 # ignore_codes = ["reconcile-gap", "epic-no-active"]
-# When set, `furrow lint` warns `provenance-missing` on every open, non-terminal
-# task whose body contains NONE of these substrings (case-insensitive) — the
-# "where did this come from / how was it verified" pressure, in the board's own
-# words. Empty (the default) keeps the check off; the vocabulary is the board's
-# convention, not furrow's.
-# provenance_markers = ["Source:", "Verified:"]
-# When set, `furrow lint` warns `title-scope-marker` on every open, non-terminal
-# task whose TITLE contains one of these substrings (case-insensitive) — the
-# board's idiom for "scope narrowed in place", the signal to split the remainder
-# out or retire the task instead of annotating further. Empty (default) = off.
-# title_scope_markers = ["残り:", "only:"]
 # When > 0, `furrow lint` warns `stale-inbox` on every open task sitting in the
 # default (intake) lane for at least this many days without an update — the
 # inbox-zero pressure (intake is for triage; backlog is where waiting is fine).
 # Shorter and lane-bound, unlike [revisit].stale_days. 0 (the default) = off.
 # stale_inbox_days = 0
+# When true, `furrow lint` errors `epic-required` on every open task filed under
+# no epic, once the board has an epic. Off by default: furrow itself works with
+# an unfiled task (`next` hands it out beside the active epic's), so requiring
+# an epic is this board's choice.
+# epic_required = false
 
 # [lint.severity] re-levels one code for THIS board: code = "error" | "warn".
 # For the code whose shipped level fits one operation and not another —
-# `due-overdue` is an error because a shared board's CI gate consumes the red,
-# so a standalone board (no CI) demotes it to a warn in one committed line;
-# promoting a warn it wants gating works the same way. Unlike ignore_codes the
+# `due-overdue` is a warn because a date passes with no write, so a board whose
+# scheduled CI run should go red on it promotes it to an error in one committed
+# line; demoting an error works the same way. Unlike ignore_codes the
 # finding stays VISIBLE — only its level (and with it lint's exit code and the
 # sync ride-along's error count) changes. A level other than error/warn is
 # clamped away with a warning; a code naming no real check warns via `furrow lint`.
 # [lint.severity]
-# due-overdue = "warn"
-provenance_markers = ["完了条件:"]
+# due-overdue = "error"
 
 [due]
 # Lanes where a due date raises NOTHING — no lint finding, no `furrow brief`
@@ -122,11 +111,20 @@ provenance_markers = ["完了条件:"]
 # committed and shared: a bare --due date binds the END of that day, and "that
 # day" has to mean one thing whether the operator's machine or a UTC CI runner
 # writes it. A name that will not load falls back to the process zone with a
-# warning that furrow lint surfaces. A shared board that carries a REPEATING
-# task needs one: its series is expanded, and the day a close settles is
+# warning that furrow lint surfaces, and so does "Local" — it names the running
+# machine, which is the absence of a calendar, not one. A board that carries a REPEATING
+# task needs one (on every mode — the mode changes wording only): its series is expanded, and the day a close settles is
 # chosen, in the zone of whichever machine closes it, so a UTC CI runner lands
 # a weekly/monthly occurrence a day off for anyone bound in another zone —
-# furrow lint errors repeat-no-timezone until the calendar is declared.
+# furrow lint errors repeat-no-timezone until the calendar is declared. It is
+# also the zone every calendar-bound value is PRINTED in — a due, a repeat
+# anchor — so a row carries the date the board promised wherever it is read;
+# event stamps (created/updated/closed) stay in the reader's own zone.
+# Declaring or changing it rewrites no task: the stored instants are read in
+# the new zone, and furrow config set lists the series whose dates that moves,
+# as the calendar it replaces read them. On a board that declared none that is
+# the zone of the machine running the command, so a series bound from a machine
+# in another zone is not among them.
 # timezone = "Asia/Tokyo"
 timezone = "Asia/Tokyo"
 
@@ -135,32 +133,12 @@ timezone = "Asia/Tokyo"
 # stale. 0 disables the stale signal (the other revisit signals still fire).
 stale_days = 30
 
-[review]
-# Days a repo may go without a human `furrow review <repo>` before
-# `furrow sync` nudges it as unreviewed (on the revisit line), AND days a
-# STANDING epic may go past its last `furrow review <epic-ref>` before
-# revisit raises epic_review_due — one review clock for the whole board.
-# 0 disables both. A never-reviewed repo or box stays quiet either way.
-stale_after_days = 14
-
-[session]
-# The co-located-session write guard, active only under Claude Code (the
-# CLAUDECODE env; a human shell and CI pass untouched). A write that touches a
-# repo another, EARLIER-started session on this machine sits in is refused
-# (exit 2, kind `session-busy`; `add` escapes with --draft) while that session
-# is working, and goes through with a warning (stderr + `session_warn` in the
-# --json envelope) once it is idle. Idle = that session's transcript ends in an
-# assistant end_turn record (its turn is over, however recent the write), or,
-# when the turn is not known to have ended, it has been silent for more than
-# this many seconds — the ceiling that keeps a long tool call or an unanswered
-# permission prompt from refusing forever. A session whose transcript cannot
-# be found is measured from its start under the same ceiling. 0 turns refusals
-# off: every clash is a warning (the guard stays on).
-busy_seconds = 300
-
-[alias]
-# Board-level command aliases, git-style: `furrow <name> …` expands to the
-# command string with the rest of argv appended. A builtin always wins (a
-# shadowing alias is inert; `furrow lint` warns `alias-shadow`). Lives in this
-# committed file so the whole board shares one vocabulary.
-# triage = "set --status backlog"
+# Parked lanes (terminal, not the done lane) revisit keeps watching; unset, it
+# skips every terminal lane. A task in a lane named here raises the two signals
+# that say its wait may be over: dep-done when a dependency closes, and stale
+# once nobody has touched it for stale_days — unless the wait has a clock of
+# its own (a due still ahead in a lane [due] tracks, or a dependency revisit
+# still reads). Answer a stale one with `furrow note <id> "still waiting"`:
+# it advances `updated`, so stale stays off until the next window and the body
+# keeps the record. `furrow lint`'s reconcile-gap reads the same lanes.
+# watch_lanes = ["waiting"]

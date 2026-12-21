@@ -1,10 +1,11 @@
 # seed
 
 The board's source, in the shape `furrow add --batch` reads: one task per
-line in `tasks.ndjson`, one box per line in `epics.ndjson` (boxes are
-created first with `furrow epic add` / `epic dep`; `--batch` resolves the
-`epic` field by title). Keys are readable slugs (`venue-quote-c`); a
-`[[key]]` in a body, title, or checklist item and a key in `deps` become
+line in `tasks.ndjson`, one epic per line in `epics.ndjson` (epics are
+created first with `furrow epic add` / `epic set --add-dep`; `--batch`
+resolves the `epic` field by title). Keys are readable slugs
+(`venue-quote-c`); a `[[key]]` in a body, title, or checklist item and a
+key in `deps` become
 the minted id when the batch runs, so the file is the whole dependency
 graph with no id known in advance. A checklist entry is a string or the
 shard's own `{"text", "done"}` item, so the rows a done or half-done task
@@ -20,6 +21,6 @@ that produces it is open.
 
 This file, not the shards, is what a reader edits to change the story:
 the live board is regenerated from it by `sh seed/rebuild.sh` (empty the
-store, create the boxes, `furrow add --batch seed/tasks.ndjson`) followed
+store, create the epics, `furrow add --batch seed/tasks.ndjson`) followed
 by `furrow sync`, and every regeneration mints new ids — a drill run on
 the regenerated board is a new baseline in `docs/drills.md`.
