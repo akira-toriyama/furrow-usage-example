@@ -17,7 +17,7 @@ and append the numbers to the results table at the end.
 cd furrow-usage-example
 git rev-parse --short HEAD        # the board state the run measured
 furrow version                    # the furrow the run measured
-furrow sync && furrow brief       # the session-start read, exactly as CLAUDE.md prescribes
+furrow sync --pull-only && furrow brief   # the session-start read, exactly as README.md prescribes
 ```
 
 Record both values in the run log. A run on a different board commit or a
