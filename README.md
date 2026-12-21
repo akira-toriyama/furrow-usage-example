@@ -32,8 +32,11 @@ The store is repo-local, so discovery needs no configuration:
 
 ```sh
 cd furrow-usage-example
-furrow sync && furrow brief
+furrow sync --pull-only && furrow brief
 ```
+
+`--pull-only` never pushes, so it also works in a clone that cannot push.
+To publish a change to the board, run a plain `furrow sync`.
 
 `furrow lint` is this board's rulebook; [CLAUDE.md](CLAUDE.md) holds the
 rules lint cannot express, one line each. Every command's contract is
