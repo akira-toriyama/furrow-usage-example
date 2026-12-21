@@ -6,6 +6,9 @@
 # staged deletions and the new shards ride `furrow sync` together.
 set -eu
 cd "$(dirname "$0")/.."
+# Every write must reach the store this script empties. An inherited FURROW_DIR
+# would send the new epics to another board.
+export FURROW_DIR="$PWD/.furrow"
 git rm -rq .furrow/tasks .furrow/bodies .furrow/epics
 mkdir -p .furrow/tasks .furrow/bodies .furrow/epics
 jq -c . seed/epics.ndjson | while IFS= read -r line; do
