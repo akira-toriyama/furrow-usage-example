@@ -1,7 +1,7 @@
 {
   "id": "t-zapdx",
   "title": "会場候補 6 件を洗い出して比較表の基本情報を埋める",
-  "status": "done",
+  "lane": "done",
   "priority": 100,
   "value": 4,
   "effort": 2,
@@ -37,8 +37,6 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": "2026-09-25T08:42:18Z",
-  "reviewed": null,
-  "body": "bodies/t-zapdx.md",
   "epic": "e-1rxdr",
   "due": "2026-09-07T14:59:59Z"
 }

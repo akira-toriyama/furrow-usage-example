@@ -1,7 +1,7 @@
 {
   "id": "t-8yac1",
   "title": "候補 3 件に空き・料金・設備の問い合わせメールを送信する",
-  "status": "done",
+  "lane": "done",
   "priority": 130,
   "value": 5,
   "effort": 2,
@@ -40,8 +40,6 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": "2026-09-25T08:42:18Z",
-  "reviewed": null,
-  "body": "bodies/t-8yac1.md",
   "epic": "e-1rxdr",
   "due": "2026-09-14T14:59:59Z"
 }

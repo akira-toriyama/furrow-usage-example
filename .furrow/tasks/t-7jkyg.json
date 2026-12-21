@@ -1,7 +1,7 @@
 {
   "id": "t-7jkyg",
   "title": "持ち込み備品を全点回収しホールを原状配置に戻す",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 550,
   "value": 4,
   "effort": 3,
@@ -35,9 +35,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-7jkyg.md",
   "epic": "e-m7fnh",
   "due": "2026-11-21T12:45:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

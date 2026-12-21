@@ -1,7 +1,7 @@
 {
   "id": "t-q5e6n",
   "title": "返信済み A/B 2 会場の設備インベントリ 9 項目を埋める",
-  "status": "in-progress",
+  "lane": "in-progress",
   "priority": 100,
   "value": 5,
   "effort": 3,
@@ -45,9 +45,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-q5e6n.md",
   "epic": "e-1rxdr",
   "due": "2026-09-27T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

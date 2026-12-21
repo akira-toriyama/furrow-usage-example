@@ -1,7 +1,7 @@
 {
   "id": "t-2z01x",
   "title": "遅刻ゲストの扱いを決めてゲスト全員に通知する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 710,
   "value": 3,
   "effort": 1,
@@ -38,9 +38,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-2z01x.md",
   "epic": "e-gx6nj",
   "due": "2026-11-16T12:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

@@ -1,7 +1,7 @@
 {
   "id": "t-0qyaa",
   "title": "会場設備から同時に火にかけられる品数を出して調理制約表を作る",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 100,
   "value": 5,
   "effort": 2,
@@ -44,9 +44,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-0qyaa.md",
   "epic": "e-7d5r4",
   "due": "2026-10-14T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

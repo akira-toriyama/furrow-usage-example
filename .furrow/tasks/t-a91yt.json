@@ -1,7 +1,7 @@
 {
   "id": "t-a91yt",
   "title": "肉と魚を店に予約発注して受取日時を確定する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 190,
   "value": 5,
   "effort": 2,
@@ -44,9 +44,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-a91yt.md",
   "epic": "e-7d5r4",
   "due": "2026-11-07T09:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

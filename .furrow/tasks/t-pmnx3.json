@@ -1,7 +1,7 @@
 {
   "id": "t-pmnx3",
   "title": "支出済み額を集計して残予算を body に更新する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 240,
   "value": 3,
   "effort": 1,
@@ -37,8 +37,6 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-pmnx3.md",
   "epic": "e-7d5r4",
   "due": "2026-10-17T14:59:59Z",
   "repeat": "FREQ=WEEKLY;UNTIL=20261121T235959Z;BYDAY=SA",

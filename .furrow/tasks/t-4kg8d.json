@@ -1,7 +1,7 @@
 {
   "id": "t-4kg8d",
   "title": "候補 3 件の持ち込み酒可否とゴミ持ち帰り規定を書面で取り付ける",
-  "status": "waiting",
+  "lane": "waiting",
   "priority": 110,
   "value": 4,
   "effort": 2,
@@ -46,9 +46,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-4kg8d.md",
   "epic": "e-1rxdr",
   "due": "2026-09-24T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

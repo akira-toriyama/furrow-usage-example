@@ -1,7 +1,7 @@
 {
   "id": "t-pq4pm",
   "title": "未回収の出欠と食事制限申告を毎週日曜に督促する",
-  "status": "ready",
+  "lane": "ready",
   "priority": 160,
   "value": 3,
   "effort": 1,
@@ -31,8 +31,6 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-pq4pm.md",
   "epic": "e-1rxdr",
   "due": "2026-09-20T11:00:00Z",
   "repeat": "FREQ=WEEKLY;UNTIL=20261011T235959Z",

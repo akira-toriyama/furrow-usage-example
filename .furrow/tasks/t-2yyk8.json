@@ -1,7 +1,7 @@
 {
   "id": "t-2yyk8",
   "title": "前菜用のフォカッチャを前日に自分で焼く",
-  "status": "icebox",
+  "lane": "icebox",
   "priority": 100,
   "value": 2,
   "effort": 3,
@@ -29,7 +29,5 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-2yyk8.md",
   "epic": "e-7d5r4"
 }

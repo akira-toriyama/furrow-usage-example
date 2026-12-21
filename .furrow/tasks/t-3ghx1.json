@@ -1,7 +1,7 @@
 {
   "id": "t-3ghx1",
   "title": "鍵の受け取り・返却方法と入退館手順を書面で確定する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 490,
   "value": 4,
   "effort": 1,
@@ -37,9 +37,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-3ghx1.md",
   "epic": "e-1rxdr",
   "due": "2026-10-22T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

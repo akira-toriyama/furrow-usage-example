@@ -1,7 +1,7 @@
 {
   "id": "t-pf9z8",
   "title": "19:00 に肉の火入れを開始し 19:30 に12皿を提供する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 820,
   "value": 5,
   "effort": 4,
@@ -40,9 +40,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-pf9z8.md",
   "epic": "e-gx6nj",
   "due": "2026-11-21T10:30:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

@@ -1,7 +1,7 @@
 {
   "id": "t-d0w90",
   "title": "ゴミを全量持ち帰り翌日に分別して廃棄する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 580,
   "value": 4,
   "effort": 3,
@@ -35,9 +35,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-d0w90.md",
   "epic": "e-m7fnh",
   "due": "2026-11-22T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

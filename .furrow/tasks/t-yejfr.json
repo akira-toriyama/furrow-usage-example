@@ -1,7 +1,7 @@
 {
   "id": "t-yejfr",
   "title": "コース5品それぞれに候補を3案出して骨格表を1枚にまとめる",
-  "status": "ready",
+  "lane": "ready",
   "priority": 100,
   "value": 4,
   "effort": 2,
@@ -35,9 +35,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-yejfr.md",
   "epic": "e-7d5r4",
   "due": "2026-09-30T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

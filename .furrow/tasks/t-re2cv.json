@@ -1,7 +1,7 @@
 {
   "id": "t-re2cv",
   "title": "BGM プレイリストを作り当日 17:00 から流す",
-  "status": "icebox",
+  "lane": "icebox",
   "priority": 160,
   "value": 2,
   "effort": 1,
@@ -29,7 +29,5 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-re2cv.md",
   "epic": "e-gx6nj"
 }

@@ -1,7 +1,7 @@
 {
   "id": "t-az36w",
   "title": "15人前の1人前量を決めて食材ごとの総重量を算出する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 140,
   "value": 4,
   "effort": 2,
@@ -41,9 +41,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-az36w.md",
   "epic": "e-7d5r4",
   "due": "2026-10-24T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

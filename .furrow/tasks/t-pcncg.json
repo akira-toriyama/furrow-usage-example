@@ -1,7 +1,7 @@
 {
   "id": "t-pcncg",
   "title": "レシートを全件集計し予算80,000円との差額を確定する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 600,
   "value": 5,
   "effort": 3,
@@ -38,9 +38,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-pcncg.md",
   "epic": "e-m7fnh",
   "due": "2026-11-24T12:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

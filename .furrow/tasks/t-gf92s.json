@@ -1,7 +1,7 @@
 {
   "id": "t-gf92s",
   "title": "未返信 2 名を追い欠員を補欠で埋めて出席 12 名を確定する",
-  "status": "waiting",
+  "lane": "waiting",
   "priority": 120,
   "value": 5,
   "effort": 2,
@@ -37,9 +37,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-gf92s.md",
   "epic": "e-1rxdr",
   "due": "2026-09-29T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

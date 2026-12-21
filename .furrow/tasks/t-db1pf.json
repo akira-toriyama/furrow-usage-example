@@ -1,7 +1,7 @@
 {
   "id": "t-db1pf",
   "title": "5品それぞれにワインを1本ずつ合わせるペアリングを組む",
-  "status": "icebox",
+  "lane": "icebox",
   "priority": 110,
   "value": 2,
   "effort": 3,
@@ -29,7 +29,5 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-db1pf.md",
   "epic": "e-7d5r4"
 }

@@ -1,7 +1,7 @@
 {
   "id": "t-21dyp",
   "title": "ゲスト12名と手伝い2名に礼状メッセージを送る",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 650,
   "value": 3,
   "effort": 1,
@@ -29,9 +29,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-21dyp.md",
   "epic": "e-m7fnh",
   "due": "2026-11-22T03:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

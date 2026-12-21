@@ -1,7 +1,7 @@
 {
   "id": "t-q6ba3",
   "title": "会場設備との差分から器具持ち込みリストを確定する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 300,
   "value": 4,
   "effort": 2,
@@ -35,9 +35,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-q6ba3.md",
   "epic": "e-30t1m",
   "due": "2026-11-09T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

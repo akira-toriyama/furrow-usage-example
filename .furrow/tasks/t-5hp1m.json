@@ -1,7 +1,7 @@
 {
   "id": "t-5hp1m",
   "title": "原状回復チェックを写真付きで一巡して退出可にする",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 560,
   "value": 5,
   "effort": 2,
@@ -41,9 +41,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-5hp1m.md",
   "epic": "e-m7fnh",
   "due": "2026-11-21T12:55:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

@@ -1,7 +1,7 @@
 {
   "id": "t-g5asy",
   "title": "候補 3 件のキャンセル料段階と延長不可条件を条文で確認して比較表に書く",
-  "status": "ready",
+  "lane": "ready",
   "priority": 150,
   "value": 4,
   "effort": 2,
@@ -46,9 +46,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-g5asy.md",
   "epic": "e-1rxdr",
   "due": "2026-09-26T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

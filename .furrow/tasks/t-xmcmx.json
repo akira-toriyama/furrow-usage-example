@@ -1,7 +1,7 @@
 {
   "id": "t-xmcmx",
   "title": "食事制限申告フォームを作成し配布して出席者全員分を回収する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 435,
   "value": 5,
   "effort": 2,
@@ -40,9 +40,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-xmcmx.md",
   "epic": "e-1rxdr",
   "due": "2026-10-10T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

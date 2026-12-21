@@ -1,7 +1,7 @@
 {
   "id": "t-f429m",
   "title": "工程表と冷凍庫在庫を週次で突き合わせる",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 430,
   "value": 3,
   "effort": 1,
@@ -35,8 +35,6 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-f429m.md",
   "epic": "e-30t1m",
   "due": "2026-11-07T14:59:59Z",
   "repeat": "FREQ=WEEKLY;UNTIL=20261120T235959Z;BYDAY=SA",

@@ -1,7 +1,7 @@
 {
   "id": "t-wjj50",
   "title": "一人当たりの精算額を算出して内訳をゲストに配る",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 610,
   "value": 5,
   "effort": 2,
@@ -33,9 +33,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-wjj50.md",
   "epic": "e-m7fnh",
   "due": "2026-11-26T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

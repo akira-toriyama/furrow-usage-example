@@ -1,7 +1,7 @@
 {
   "id": "t-x1fwz",
   "title": "食材・飲み物・消耗品の予算枠を上限額付きで3分割する",
-  "status": "ready",
+  "lane": "ready",
   "priority": 110,
   "value": 4,
   "effort": 1,
@@ -32,9 +32,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-x1fwz.md",
   "epic": "e-7d5r4",
   "due": "2026-09-27T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

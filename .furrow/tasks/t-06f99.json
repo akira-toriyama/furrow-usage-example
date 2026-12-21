@@ -1,7 +1,7 @@
 {
   "id": "t-06f99",
   "title": "仕込み品にラベルを貼り搬入順に積載する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 420,
   "value": 5,
   "effort": 3,
@@ -44,9 +44,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-06f99.md",
   "epic": "e-30t1m",
   "due": "2026-11-20T13:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

@@ -1,7 +1,7 @@
 {
   "id": "t-j4ykr",
   "title": "回収したアレルギー申告を献立案に突き合わせて抵触品目を一覧化する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 110,
   "value": 5,
   "effort": 2,
@@ -42,9 +42,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-j4ykr.md",
   "epic": "e-7d5r4",
   "due": "2026-10-16T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

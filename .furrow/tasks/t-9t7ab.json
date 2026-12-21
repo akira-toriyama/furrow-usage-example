@@ -1,7 +1,7 @@
 {
   "id": "t-9t7ab",
   "title": "候補 2 件を現地下見して搬入経路・エレベーター・台車可否を実測する",
-  "status": "ready",
+  "lane": "ready",
   "priority": 140,
   "value": 4,
   "effort": 3,
@@ -45,8 +45,6 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-9t7ab.md",
   "epic": "e-1rxdr",
   "due": "2026-10-03T09:00:00Z"
 }

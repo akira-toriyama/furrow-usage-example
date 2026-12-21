@@ -1,7 +1,7 @@
 {
   "id": "t-e2grh",
   "title": "酒とソフトドリンクの銘柄と本数を決めて発注する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 210,
   "value": 4,
   "effort": 2,
@@ -44,9 +44,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-e2grh.md",
   "epic": "e-7d5r4",
   "due": "2026-11-09T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

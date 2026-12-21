@@ -1,7 +1,7 @@
 {
   "id": "t-5fbnk",
   "title": "16:50 に提供手順を読み合わせアレルギー皿を分離する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 790,
   "value": 5,
   "effort": 2,
@@ -44,9 +44,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-5fbnk.md",
   "epic": "e-gx6nj",
   "due": "2026-11-21T07:50:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

@@ -1,7 +1,7 @@
 {
   "id": "t-8j45g",
   "title": "17:00 に入場を迎え 17:30 に全員を着席させる",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 800,
   "value": 4,
   "effort": 2,
@@ -44,9 +44,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-8j45g.md",
   "epic": "e-gx6nj",
   "due": "2026-11-21T08:30:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

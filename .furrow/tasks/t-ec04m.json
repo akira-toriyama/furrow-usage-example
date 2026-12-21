@@ -1,7 +1,7 @@
 {
   "id": "t-ec04m",
   "title": "確定会場の設備インベントリ確定版を凍結して献立 epic へ引き渡す",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 480,
   "value": 5,
   "effort": 2,
@@ -40,9 +40,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-ec04m.md",
   "epic": "e-1rxdr",
   "due": "2026-10-10T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

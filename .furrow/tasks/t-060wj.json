@@ -1,7 +1,7 @@
 {
   "id": "t-060wj",
   "title": "5 品の試作会を実施してレシピを 15 人分で確定する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 250,
   "value": 5,
   "effort": 4,
@@ -40,9 +40,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-060wj.md",
   "epic": "e-30t1m",
   "due": "2026-10-24T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

@@ -1,7 +1,7 @@
 {
   "id": "t-v8w4w",
   "title": "5 品の仕込み工程を日付に割り付けた工程表を作る",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 270,
   "value": 5,
   "effort": 3,
@@ -40,9 +40,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-v8w4w.md",
   "epic": "e-30t1m",
   "due": "2026-11-06T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

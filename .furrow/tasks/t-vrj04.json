@@ -1,7 +1,7 @@
 {
   "id": "t-vrj04",
   "title": "5品のコースを1案に確定して品書きを書き上げる",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 130,
   "value": 5,
   "effort": 2,
@@ -38,9 +38,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-vrj04.md",
   "epic": "e-7d5r4",
   "due": "2026-10-22T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

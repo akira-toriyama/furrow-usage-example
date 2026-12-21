@@ -1,7 +1,7 @@
 {
   "id": "t-mxg58",
   "title": "総額 80,000 円の内訳を決めて会場費上限 30,000 円を比較表に固定する",
-  "status": "done",
+  "lane": "done",
   "priority": 120,
   "value": 4,
   "effort": 1,
@@ -33,8 +33,6 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": "2026-09-25T08:42:18Z",
-  "reviewed": null,
-  "body": "bodies/t-mxg58.md",
   "epic": "e-1rxdr",
   "due": "2026-09-12T14:59:59Z"
 }

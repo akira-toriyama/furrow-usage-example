@@ -1,7 +1,7 @@
 {
   "id": "t-mdgcy",
   "title": "申し送りを読み直して陳腐化した項目を書き換える",
-  "status": "icebox",
+  "lane": "icebox",
   "priority": 150,
   "value": 2,
   "effort": 1,
@@ -30,8 +30,6 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-mdgcy.md",
   "epic": "e-m7fnh",
   "due": "2027-11-21T14:59:59Z",
   "repeat": "FREQ=MONTHLY;INTERVAL=12",

@@ -1,7 +1,7 @@
 {
   "id": "t-zbgbr",
   "title": "生鮮・氷の最終買い出しと予約品の受け取りを終える",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 390,
   "value": 5,
   "effort": 3,
@@ -38,9 +38,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-zbgbr.md",
   "epic": "e-30t1m",
   "due": "2026-11-20T02:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

@@ -1,7 +1,7 @@
 {
   "id": "t-ww1dq",
   "title": "冷蔵と芯温の測定を当日4回行い記録に残す",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 760,
   "value": 4,
   "effort": 2,
@@ -42,9 +42,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-ww1dq.md",
   "epic": "e-gx6nj",
   "due": "2026-11-21T10:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

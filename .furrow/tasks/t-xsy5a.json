@@ -1,7 +1,7 @@
 {
   "id": "t-xsy5a",
   "title": "未収の参加費を名指しでリマインドする",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 630,
   "value": 3,
   "effort": 1,
@@ -30,8 +30,6 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-xsy5a.md",
   "epic": "e-m7fnh",
   "due": "2026-11-29T11:00:00Z",
   "repeat": "FREQ=WEEKLY;UNTIL=20261227T235959Z",

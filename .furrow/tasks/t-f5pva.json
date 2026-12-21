@@ -1,7 +1,7 @@
 {
   "id": "t-f5pva",
   "title": "C 会場から見積書と設備回答を受領して比較表の C 列を埋める",
-  "status": "waiting",
+  "lane": "waiting",
   "priority": 100,
   "value": 3,
   "effort": 1,
@@ -39,9 +39,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-f5pva.md",
   "epic": "e-1rxdr",
   "due": "2026-09-22T09:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

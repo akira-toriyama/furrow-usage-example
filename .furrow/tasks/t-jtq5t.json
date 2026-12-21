@@ -1,7 +1,7 @@
 {
   "id": "t-jtq5t",
   "title": "当日仕上げの火入れ料理を試作して逆算タイムラインを確定する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 160,
   "value": 5,
   "effort": 3,
@@ -42,8 +42,6 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-jtq5t.md",
   "epic": "e-7d5r4",
   "due": "2026-11-03T14:59:59Z"
 }

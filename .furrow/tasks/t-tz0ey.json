@@ -1,7 +1,7 @@
 {
   "id": "t-tz0ey",
   "title": "デザートを型入れして冷やし固める",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 410,
   "value": 4,
   "effort": 2,
@@ -35,9 +35,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-tz0ey.md",
   "epic": "e-30t1m",
   "due": "2026-11-20T09:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

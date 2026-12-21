@@ -1,7 +1,7 @@
 {
   "id": "t-ftt62",
   "title": "消耗品リストを確定して通販でまとめて発注する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 220,
   "value": 3,
   "effort": 1,
@@ -42,9 +42,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-ftt62.md",
   "epic": "e-7d5r4",
   "due": "2026-11-08T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

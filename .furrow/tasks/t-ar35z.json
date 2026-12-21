@@ -1,7 +1,7 @@
 {
   "id": "t-ar35z",
   "title": "手伝い2名から当日の入り時刻と担当の確定返信をもらう",
-  "status": "waiting",
+  "lane": "waiting",
   "priority": 130,
   "value": 4,
   "effort": 1,
@@ -33,9 +33,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-ar35z.md",
   "epic": "e-gx6nj",
   "due": "2026-11-14T12:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

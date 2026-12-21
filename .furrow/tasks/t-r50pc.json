@@ -1,7 +1,7 @@
 {
   "id": "t-r50pc",
   "title": "機材不動・食材忘れのリカバリ手順を A4 1枚にまとめて当日持参する",
-  "status": "ready",
+  "lane": "ready",
   "priority": 170,
   "value": 4,
   "effort": 2,
@@ -36,9 +36,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-r50pc.md",
   "epic": "e-gx6nj",
   "due": "2026-11-19T12:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

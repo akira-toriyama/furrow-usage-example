@@ -1,7 +1,7 @@
 {
   "id": "t-9hwy2",
   "title": "当日火入れする肉の下処理を終えて冷蔵する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 400,
   "value": 5,
   "effort": 3,
@@ -41,9 +41,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-9hwy2.md",
   "epic": "e-30t1m",
   "due": "2026-11-20T06:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

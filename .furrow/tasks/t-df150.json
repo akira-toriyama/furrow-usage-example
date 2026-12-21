@@ -1,7 +1,7 @@
 {
   "id": "t-df150",
   "title": "当日写真を集約して共有アルバムのリンクを全員に配る",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 640,
   "value": 3,
   "effort": 2,
@@ -33,9 +33,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-df150.md",
   "epic": "e-m7fnh",
   "due": "2026-11-25T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

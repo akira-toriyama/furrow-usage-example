@@ -1,7 +1,7 @@
 {
   "id": "t-ekwmb",
   "title": "鍵を返却して退出完了の確認を会場から取る",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 570,
   "value": 5,
   "effort": 1,
@@ -31,9 +31,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-ekwmb.md",
   "epic": "e-m7fnh",
   "due": "2026-11-21T13:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

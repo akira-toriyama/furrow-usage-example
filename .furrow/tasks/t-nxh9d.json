@@ -1,7 +1,7 @@
 {
   "id": "t-nxh9d",
   "title": "会場費を入金期限までに振り込んで振込控えを保存する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 470,
   "value": 5,
   "effort": 1,
@@ -37,8 +37,6 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-nxh9d.md",
   "epic": "e-1rxdr",
   "due": "2026-10-12T06:00:00Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "t-msexg",
   "title": "肉の火入れリハーサルを本番と同じ手順で行い所要時間を実測する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 700,
   "value": 4,
   "effort": 3,
@@ -34,8 +34,6 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-msexg.md",
   "epic": "e-gx6nj",
   "due": "2026-10-31T09:00:00Z",
   "repeat": "FREQ=WEEKLY;UNTIL=20261114T235959Z;BYDAY=SA",

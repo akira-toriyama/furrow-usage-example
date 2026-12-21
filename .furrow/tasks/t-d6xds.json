@@ -1,7 +1,7 @@
 {
   "id": "t-d6xds",
   "title": "撤収タイムライン(20:45-22:00)を作り手伝い2名に配る",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 520,
   "value": 5,
   "effort": 2,
@@ -41,9 +41,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-d6xds.md",
   "epic": "e-m7fnh",
   "due": "2026-11-20T12:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

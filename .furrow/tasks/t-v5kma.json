@@ -1,7 +1,7 @@
 {
   "id": "t-v5kma",
   "title": "開催日 11/21 をゲスト 12 名に打診して一次の可否回答を集める",
-  "status": "done",
+  "lane": "done",
   "priority": 110,
   "value": 5,
   "effort": 2,
@@ -31,8 +31,6 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": "2026-09-25T08:42:18Z",
-  "reviewed": null,
-  "body": "bodies/t-v5kma.md",
   "epic": "e-1rxdr",
   "due": "2026-09-10T14:59:59Z"
 }

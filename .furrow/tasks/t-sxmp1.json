@@ -1,7 +1,7 @@
 {
   "id": "t-sxmp1",
   "title": "18:45 までに前菜・スープ・魚の3皿を出し切る",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 810,
   "value": 5,
   "effort": 4,
@@ -43,9 +43,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-sxmp1.md",
   "epic": "e-gx6nj",
   "due": "2026-11-21T09:45:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

@@ -1,7 +1,7 @@
 {
   "id": "t-wbhsk",
   "title": "アレルギー・苦手・ベジ申告の設問文を確定して申告フォームに渡す",
-  "status": "ready",
+  "lane": "ready",
   "priority": 120,
   "value": 5,
   "effort": 1,
@@ -41,9 +41,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-wbhsk.md",
   "epic": "e-7d5r4",
   "due": "2026-09-24T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

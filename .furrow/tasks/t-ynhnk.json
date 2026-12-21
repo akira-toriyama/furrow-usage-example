@@ -1,7 +1,7 @@
 {
   "id": "t-ynhnk",
   "title": "決定会場を本予約して予約確認書を受領する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 460,
   "value": 5,
   "effort": 2,
@@ -40,8 +40,6 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-ynhnk.md",
   "epic": "e-1rxdr",
   "due": "2026-10-04T08:00:00Z"
 }

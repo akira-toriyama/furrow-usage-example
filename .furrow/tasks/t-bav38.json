@@ -1,7 +1,7 @@
 {
   "id": "t-bav38",
   "title": "20:15 にデザートを出し 21:00 に解散をアナウンスする",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 830,
   "value": 4,
   "effort": 2,
@@ -43,9 +43,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-bav38.md",
   "epic": "e-gx6nj",
   "due": "2026-11-21T12:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

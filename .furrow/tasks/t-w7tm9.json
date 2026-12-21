@@ -1,7 +1,7 @@
 {
   "id": "t-w7tm9",
   "title": "仕込みの実測時間と歩留まりを記録に残す",
-  "status": "icebox",
+  "lane": "icebox",
   "priority": 120,
   "value": 2,
   "effort": 2,
@@ -34,7 +34,5 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-w7tm9.md",
   "epic": "e-30t1m"
 }

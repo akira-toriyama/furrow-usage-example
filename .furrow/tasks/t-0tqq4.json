@@ -1,7 +1,7 @@
 {
   "id": "t-0tqq4",
   "title": "買い物リスト全品に単価見積りを入れて予算枠内に収める",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 230,
   "value": 5,
   "effort": 2,
@@ -45,9 +45,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-0tqq4.md",
   "epic": "e-7d5r4",
   "due": "2026-11-11T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

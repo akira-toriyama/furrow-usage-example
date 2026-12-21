@@ -1,7 +1,7 @@
 {
   "id": "t-2vdgv",
   "title": "食器と調理器具を全部洗って会場の所定位置に戻す",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 540,
   "value": 4,
   "effort": 4,
@@ -36,9 +36,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-2vdgv.md",
   "epic": "e-m7fnh",
   "due": "2026-11-21T12:40:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

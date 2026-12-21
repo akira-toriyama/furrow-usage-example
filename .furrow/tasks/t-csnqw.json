@@ -1,7 +1,7 @@
 {
   "id": "t-csnqw",
   "title": "会場を 1 件に決定して決定理由と次点を比較表に記録する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 450,
   "value": 5,
   "effort": 2,
@@ -43,9 +43,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-csnqw.md",
   "epic": "e-1rxdr",
   "due": "2026-10-03T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

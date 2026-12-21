@@ -1,7 +1,7 @@
 {
   "id": "t-v7b2h",
   "title": "参加費をゲスト12名から集金して未収ゼロにする",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 620,
   "value": 5,
   "effort": 2,
@@ -30,9 +30,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-v7b2h.md",
   "epic": "e-m7fnh",
   "due": "2026-12-03T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

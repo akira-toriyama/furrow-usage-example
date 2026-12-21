@@ -1,7 +1,7 @@
 {
   "id": "t-gfjgk",
   "title": "日持ち食材の一次買い出しを終える",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 320,
   "value": 4,
   "effort": 3,
@@ -39,9 +39,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-gfjgk.md",
   "epic": "e-30t1m",
   "due": "2026-11-13T14:59:59Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

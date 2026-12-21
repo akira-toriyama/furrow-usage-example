@@ -1,7 +1,7 @@
 {
   "id": "t-3xbv0",
   "title": "開催 1 週間前に会場へ最終確認を入れて当日の緊急連絡先を確保する",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 510,
   "value": 4,
   "effort": 1,
@@ -43,9 +43,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-3xbv0.md",
   "epic": "e-1rxdr",
   "due": "2026-11-14T03:00:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }

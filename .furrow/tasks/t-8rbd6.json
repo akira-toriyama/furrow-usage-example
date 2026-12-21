@@ -1,7 +1,7 @@
 {
   "id": "t-8rbd6",
   "title": "16:40 にデザートを仕上げて冷蔵保管に入れる",
-  "status": "backlog",
+  "lane": "backlog",
   "priority": 770,
   "value": 4,
   "effort": 3,
@@ -35,9 +35,7 @@
   "created": "2026-09-25T08:42:18Z",
   "updated": "2026-12-12T13:37:59Z",
   "closed": null,
-  "reviewed": null,
-  "body": "bodies/t-8rbd6.md",
   "epic": "e-gx6nj",
   "due": "2026-11-21T07:40:00Z",
-  "anchor": "e-1rxdr"
+  "follows": "e-1rxdr"
 }
