@@ -9,6 +9,20 @@ cd "$(dirname "$0")/.."
 # Every write must reach the store this script empties. An inherited FURROW_DIR
 # would send the new epics to another board.
 export FURROW_DIR="$PWD/.furrow"
+# Ask before the deletion: a furrow on another schema refuses the first
+# `epic add`, and by then the store is empty.
+board=$(furrow board --json)
+if [ "$(printf '%s' "$board" | jq -r .writable)" != true ]; then
+  state=$(printf '%s' "$board" | jq -r .schema_state)
+  echo "seed/rebuild.sh: furrow cannot write this board (schema_state: $state). Nothing was deleted." >&2
+  if [ "$state" = outdated ]; then
+    # The sync commits the upgraded shards; `git rm` below refuses modified ones.
+    echo "Run \`furrow upgrade --yes\` and \`furrow sync\`, then this script again." >&2
+  else
+    echo "Run \`furrow doctor\` to see why." >&2
+  fi
+  exit 1
+fi
 git rm -rq .furrow/tasks .furrow/bodies .furrow/epics
 mkdir -p .furrow/tasks .furrow/bodies .furrow/epics
 # Each `epic add` notes on stderr that a list narrowed to a repo leaves the epic
