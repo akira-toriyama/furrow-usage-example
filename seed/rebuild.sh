@@ -1,7 +1,7 @@
 #!/bin/sh
 # seed/rebuild.sh — regenerate the live board from seed/. Every id changes, so a
 # drill run on the result is a new baseline (docs/drills.md). Epics come from
-# epics.ndjson (add, then deps by title, then the active one), tasks from
+# epics.ndjson (add, then deps by title, then the lane), tasks from
 # tasks.ndjson in one `add --batch`. config.toml and meta.json are kept; the
 # staged deletions and the new shards ride `furrow sync` together.
 set -eu
@@ -11,6 +11,8 @@ cd "$(dirname "$0")/.."
 export FURROW_DIR="$PWD/.furrow"
 git rm -rq .furrow/tasks .furrow/bodies .furrow/epics
 mkdir -p .furrow/tasks .furrow/bodies .furrow/epics
+# Each `epic add` notes on stderr that a list narrowed to a repo leaves the epic
+# out until it has a task. The batch below files the tasks.
 jq -c . seed/epics.ndjson | while IFS= read -r line; do
   title=$(printf '%s' "$line" | jq -r .title)
   goal=$(printf '%s' "$line" | jq -r '.goal // empty')
@@ -30,10 +32,9 @@ jq -c . seed/epics.ndjson | while IFS= read -r line; do
   printf '%s' "$line" | jq -r '.deps[]' | while IFS= read -r dep; do
     furrow epic set "$title" --add-dep "$dep" >/dev/null
   done
-  if [ "$(printf '%s' "$line" | jq -r .active)" = true ]; then
-    furrow epic activate "$title" >/dev/null
-  fi
+  # `epic add` cannot open an epic, so each one takes its lane here.
+  furrow epic move "$title" "$(printf '%s' "$line" | jq -r .lane)" >/dev/null
 done
 furrow add --batch seed/tasks.ndjson --json >/dev/null
-furrow lint   # the story's passed dues are warnings; an error stops here, before the sync
+furrow lint   # the story's passed dates are warnings; an error stops here, before the sync
 echo "rebuilt: $(furrow ls --all -n 0 --json | jq length) tasks — now: furrow sync"

@@ -28,16 +28,15 @@ operator drives the run, the operator syncs; the session then runs
 ## Rules
 
 - **Read-only.** Allowed: `brief`, `ls`, `show`, `next`, `revisit`, `search`,
-  `stats`, `board`, `lint`, `vocab`, `epic ls|show`, and any `--help`, plus
-  reading any file under `.furrow/` (the config included — `furrow config`
-  has no read form; `furrow board` prints the settings that matter) and
-  under `notes/`. Forbidden: everything that writes — `add`, `set`, `move`,
-  `done`, `note`, `reconcile`, `edit`, `attach`, `check`, `claim`,
-  `release`, `apply`, `archive`, `unarchive`, `rm`, `tidy`, `upgrade`,
-  `config set`, `epic add|set|activate|deactivate|done|reopen|rm`, and
-  `sync` after the setup read. No `git` writes either. A run that wrote
-  anything is void: the board state has moved and the next run cannot be
-  compared to it.
+  `stats`, `board`, `lint`, `vocab`, `schema`, `epic ls|show|search`, and
+  any `--help`, plus reading any file under `.furrow/` (the config included —
+  `furrow config` has no read form; `furrow board` prints the settings that
+  matter) and under `notes/`. Forbidden: everything that writes — `add`,
+  `set`, `move`, `done`, `note`, `reconcile`, `edit`, `attach`, `check`,
+  `claim`, `release`, `apply`, `archive`, `unarchive`, `rm`, `tidy`,
+  `upgrade`, `config set`, `epic add|set|move|done|rm`, and `sync` after the
+  setup read. No `git` writes either. A run that wrote anything is void: the
+  board state has moved and the next run cannot be compared to it.
 - **No prose beyond what a real session would read.** The session gets the
   request, this file's rules, the repo's `README.md` and `CLAUDE.md`, and
   the board. Whatever it needs beyond those, `furrow --help`, `furrow <cmd>
@@ -92,8 +91,8 @@ One run log per drill, in `docs/drills/runs/<date>-<drill>.md`, in English,
 with these sections in this order:
 
 1. **Measured on** — board commit, furrow version, run date and local time
-   (the due band shifts with the calendar, so the same board reads
-   differently on another day).
+   (the due and start-passed bands shift with the calendar, so the same board
+   reads differently on another day).
 2. **Plan** — the fenced command block you would have run.
 3. **Hesitations** — one row per stop, in the order they happened:
 
