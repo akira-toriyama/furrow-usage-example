@@ -168,9 +168,9 @@ session is in. Every command's contract is `furrow <cmd> --help`.
 - A repeating task carries no `follows` either — a series runs from
   `repeat_anchor` — so a reschedule moves each of `-q has:repeat` BY HAND:
   its `start` and its rule's `UNTIL` both shift by the same delta as the day,
-  in one write (`furrow set <id> --start <date> --repeat '<rule>'`). No lint
-  code names a series left behind: `due-inversion` compares dues, and a
-  series has none.
+  in one write (`furrow set <id> --start <date> --repeat '<rule>'`); a lapsed
+  one takes `--repeat` alone ("The pick"). No lint code names a series left
+  behind: `due-inversion` compares dues, and a series has none.
 - The body still marks a fixed date with a line beginning `固定:` (the word
   alone is also a verb; only the line prefix is the marker). That line is
   now an EXPLANATION for the reader, not the mechanism — the absent
