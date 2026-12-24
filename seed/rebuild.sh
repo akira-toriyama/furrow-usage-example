@@ -12,6 +12,12 @@ export FURROW_DIR="$PWD/.furrow"
 # Ask before the deletion: a furrow on another schema refuses the first
 # `epic add`, and by then the store is empty.
 board=$(furrow board --json)
+# `writable` alone lets a furrow v11 through on a board still at schema 13, and
+# v11 has no `epic move`.
+if [ "$(printf '%s' "$board" | jq -r '.binary_schema_version >= 14')" != true ]; then
+  echo "seed/rebuild.sh: needs furrow v12 or newer, but this is $(furrow --version). Nothing was deleted." >&2
+  exit 1
+fi
 if [ "$(printf '%s' "$board" | jq -r .writable)" != true ]; then
   state=$(printf '%s' "$board" | jq -r .schema_state)
   echo "seed/rebuild.sh: furrow cannot write this board (schema_state: $state). Nothing was deleted." >&2
