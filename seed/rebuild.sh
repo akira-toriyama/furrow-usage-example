@@ -43,6 +43,12 @@ if [ -n "$unknown" ]; then
   exit 1
 fi
 git rm -rq .furrow/tasks .furrow/bodies .furrow/epics
+# A stop from here on leaves the store half built. The new shards are not in git,
+# so the way back also cleans them out: a second epic with the same title would
+# stop the next run.
+trap '[ $? -eq 0 ] || echo "seed/rebuild.sh: stopped after the deletion. To put the board back:
+  git checkout HEAD -- .furrow/tasks .furrow/bodies .furrow/epics
+  git clean -fdq .furrow/tasks .furrow/bodies .furrow/epics" >&2' EXIT
 mkdir -p .furrow/tasks .furrow/bodies .furrow/epics
 # Each `epic add` notes on stderr that a list narrowed to a repo leaves the epic
 # out until it has a task. The batch below files the tasks.
