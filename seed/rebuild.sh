@@ -29,6 +29,19 @@ if [ "$(printf '%s' "$board" | jq -r .writable)" != true ]; then
   fi
   exit 1
 fi
+# furrow also refuses a `meta` key that config.toml does not define, or that it
+# defines with another type.
+unknown=$(cat seed/epics.ndjson seed/tasks.ndjson | jq -rn --argjson board "$board" '
+  [inputs | .meta // {} | to_entries[]
+   | {key, type: (.value | type)}
+   | select($board.meta_keys[.key].type != .type)]
+  | unique[] | "  furrow config set meta.\(.key).type \(.type)"')
+if [ -n "$unknown" ]; then
+  echo "seed/rebuild.sh: .furrow/config.toml does not define every meta key of the seed with its type. Nothing was deleted." >&2
+  echo "Run these lines, then this script again:" >&2
+  echo "$unknown" >&2
+  exit 1
+fi
 git rm -rq .furrow/tasks .furrow/bodies .furrow/epics
 mkdir -p .furrow/tasks .furrow/bodies .furrow/epics
 # Each `epic add` notes on stderr that a list narrowed to a repo leaves the epic

@@ -24,9 +24,9 @@
 default_repo = "akira-toriyama/furrow-usage-example"
 #
 # "shared" is a board with a git remote and other writers. "standalone" is a
-# board on one machine, with no remote and no `furrow sync`. It changes only
-# what messages say (`furrow upgrade` leaves out the steps for the other
-# writers). Unset: shared.
+# board on one machine, with no remote: there `furrow sync` only commits the
+# board, where a shared board with no upstream is refused, and `furrow upgrade`
+# leaves out the steps for the other writers. Unset: shared.
 # mode = "shared"
 
 [lanes]
@@ -40,7 +40,8 @@ default_repo = "akira-toriyama/furrow-usage-example"
 #   done         finished
 #   icebox       shelved: it may come back
 #   bin          will not be done
-# The names are yours: furrow reads a lane by the keys that name it.
+# The names are yours, without a comma: furrow reads a lane by the keys that
+# name it.
 #
 # To rename a lane, in this order:
 #   1. Add the new name to `order`, and to `terminal` if the old one is there.
@@ -61,7 +62,9 @@ default_repo = "akira-toriyama/furrow-usage-example"
 order = ["inbox", "backlog", "in-progress", "ready", "waiting", "done", "icebox", "bin"]
 # Where `furrow add` puts a task when --lane is left out.
 default = "inbox"
-# Where `furrow done` puts a task. No other lane closes one.
+# Where `furrow done` puts a task; "done" when left out. No other lane
+# closes one, and while this one is not in `order`, no task is closed or
+# archived.
 done = "done"
 # The lanes `furrow next` never hands a task out of: the done lane, and the
 # parked ones. A parked task is still open.
@@ -107,10 +110,10 @@ timezone = "Asia/Tokyo"
 # this many days without an update. 0 turns stale off, and no other signal.
 stale_days = 30
 # The parked lanes (in [lanes].terminal, and not the done lane) that revisit
-# watches too, for a wait that may be over. It lists a task there when a dep is
-# done (dep-done), and when it is stale. Stale stays quiet while a start or due
-# date that counts in that lane is still ahead, or while the task waits for a
-# dep that revisit reads. If the wait goes on, say so with
+# watches too, for a wait that may be over. It lists a task there when all its
+# deps are done (dep-done), and when it is stale. Stale stays quiet while a start
+# or due date that counts in that lane is still ahead, or while the task waits
+# for a dep that revisit reads. If the wait goes on, say so with
 # `furrow note <id> "still waiting"`: that is an update, so stale is quiet for
 # stale_days more. `furrow lint` reads the same lanes for reconcile-gap.
 # Unset: no parked lane is watched.
@@ -143,8 +146,9 @@ ignore_task_lanes = ["icebox"]
 dropped_task_lanes = ["bin"]
 
 [epic.lanes]
-# The lanes of EPICS. Their names, their number and their order are yours:
-# furrow reads only the five roles that the keys below give to a lane.
+# The lanes of EPICS. Their names (without a comma), their number and their
+# order are yours: furrow reads only the five roles that the keys below give to
+# a lane.
 #   default   where `furrow epic add` puts a new epic
 #   active    the epics being worked on. `furrow next` keeps to their tasks
 #   standing  the permanent epics (an inbox, a parking lot), which nothing
@@ -218,3 +222,29 @@ prefix = "t-"
 width = 5
 # The prefix of an epic's id. It must differ from the prefix of a task's.
 epic_prefix = "e-"
+
+# Items of your own on a task or an epic, such as the weather. A key works once
+# it has a table here, so a typo is refused:
+#      furrow config set meta.weather.type string
+#      furrow set <id> --meta weather=rain
+# `type` is string, number, boolean, array or object; unset, string. Every type
+# but string is written as JSON:
+#      furrow set <id> --meta 'paths=["internal/app","docs"]'
+# `description` says what the key holds, for whoever reads the board. furrow
+# checks the type and reads nothing else into a value: no query and no order.
+# Read it with jq:
+#      furrow ls --json | jq '.[] | select(.meta.weather == "rain")'
+# To rename a key, define the new name, move the values (--rm-meta <old> and
+# --meta <new>=<value> in one `furrow set`), then delete the old table here.
+# `furrow lint` names a key that is still in use and no longer defined.
+# [meta.weather]
+# type = "string"
+# description = "the weather that day, one word"
+
+[meta.slug]
+type = "string"
+description = "a short ASCII name for the epic; the keys of its tasks in seed/tasks.ndjson start with it"
+
+[meta.courses]
+type = "array"
+description = "the courses this task makes or serves, of 前菜, スープ, 魚, 肉 and デザート"

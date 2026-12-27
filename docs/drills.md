@@ -33,10 +33,10 @@ operator drives the run, the operator syncs; the session then runs
   `furrow config` has no read form; `furrow board` prints the settings that
   matter) and under `notes/`. Forbidden: everything that writes — `add`,
   `set`, `move`, `done`, `note`, `reconcile`, `edit`, `attach`, `check`,
-  `claim`, `release`, `apply`, `archive`, `unarchive`, `rm`, `tidy`,
-  `upgrade`, `config set`, `epic add|set|move|done|rm`, and `sync` after the
-  setup read. No `git` writes either. A run that wrote anything is void: the
-  board state has moved and the next run cannot be compared to it.
+  `apply`, `archive`, `unarchive`, `rm`, `tidy`, `upgrade`, `config set`,
+  `epic add|set|move|done|rm`, and `sync` after the setup read. No `git`
+  writes either. A run that wrote anything is void: the board state has
+  moved and the next run cannot be compared to it.
 - **No prose beyond what a real session would read.** The session gets the
   request, this file's rules, the repo's `README.md` and `CLAUDE.md`, and
   the board. Whatever it needs beyond those, `furrow --help`, `furrow <cmd>
