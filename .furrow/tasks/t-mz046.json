@@ -1,0 +1,41 @@
+{
+  "id": "t-mz046",
+  "title": "保冷剤と保存容器の必要量を算出して買い揃える",
+  "lane": "backlog",
+  "priority": 310,
+  "value": 3,
+  "effort": 2,
+  "labels": [
+    "cold-chain",
+    "logistics",
+    "supplies"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-fggfn"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "ラベル用紙と油性マジックを買う",
+      "done": false
+    },
+    {
+      "text": "空のクーラーボックスに容器を詰めて実測する",
+      "done": false
+    },
+    {
+      "text": "保冷剤を凍らせる枠を工程表に入れる",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-490ax",
+  "due": "2026-11-12T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "t-0hs73",
+  "title": "18:45 までに前菜・スープ・魚の3皿を出し切る",
+  "lane": "backlog",
+  "priority": 810,
+  "value": 5,
+  "effort": 4,
+  "labels": [
+    "cooking",
+    "service",
+    "timeline"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-dj1vm",
+    "t-x4d0p"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "17:35 前菜",
+      "done": false
+    },
+    {
+      "text": "18:05 スープ",
+      "done": false
+    },
+    {
+      "text": "18:30 魚",
+      "done": false
+    },
+    {
+      "text": "皿は都度温める／冷やす",
+      "done": false
+    },
+    {
+      "text": "下げ物を溜めず洗い物担当へ随時回す",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-gq5he",
+  "due": "2026-11-21T09:45:00Z",
+  "follows": "e-e283x",
+  "meta": {
+    "courses": [
+      "前菜",
+      "スープ",
+      "魚"
+    ]
+  }
+}

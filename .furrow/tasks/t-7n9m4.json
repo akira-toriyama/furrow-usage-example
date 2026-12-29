@@ -1,0 +1,49 @@
+{
+  "id": "t-7n9m4",
+  "title": "回収したアレルギー申告を献立案に突き合わせて抵触品目を一覧化する",
+  "lane": "backlog",
+  "priority": 110,
+  "value": 5,
+  "effort": 2,
+  "labels": [
+    "allergy",
+    "intake"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-js086",
+    "t-vpcxq"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "12名分の回答を1行1名で転記する",
+      "done": false
+    },
+    {
+      "text": "未回答者を名指しで残し、督促を会場 epic の週次督促（[[t-h3382]]）に戻す",
+      "done": false
+    },
+    {
+      "text": "抵触した案と品目を対にして書く",
+      "done": false
+    },
+    {
+      "text": "「加熱すれば可」など条件付きの回答を別枠にする",
+      "done": false
+    },
+    {
+      "text": "手伝い2名と自分の申告も同じ表に入れる",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-2sexj",
+  "due": "2026-10-16T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

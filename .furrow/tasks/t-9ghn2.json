@@ -1,0 +1,38 @@
+{
+  "id": "t-9ghn2",
+  "title": "前菜用のフォカッチャを前日に自分で焼く",
+  "lane": "icebox",
+  "priority": 100,
+  "value": 2,
+  "effort": 3,
+  "labels": [
+    "dropped",
+    "menu-design"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-x4d0p"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "会場にオーブンがあるか確認する",
+      "done": false
+    },
+    {
+      "text": "発酵2時間が前日仕込み枠に載るか見る",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-2sexj",
+  "meta": {
+    "courses": [
+      "前菜"
+    ]
+  }
+}

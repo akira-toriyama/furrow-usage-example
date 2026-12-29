@@ -1,0 +1,50 @@
+{
+  "id": "t-jcd81",
+  "title": "会場を 1 件に決定して決定理由と次点を比較表に記録する",
+  "lane": "backlog",
+  "priority": 450,
+  "value": 5,
+  "effort": 2,
+  "labels": [
+    "cand-a",
+    "cand-b",
+    "cand-c",
+    "decision",
+    "venue-selection"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-4cqv9",
+    "t-8tb39",
+    "t-bztq7",
+    "t-kkkvd",
+    "t-w57ae",
+    "t-zkr3s"
+  ],
+  "refs": [
+    "file:notes/venue-compare.md:1"
+  ],
+  "checklist": [
+    {
+      "text": "5 軸の採点表を body に書く",
+      "done": false
+    },
+    {
+      "text": "次点と落選理由を 1 行ずつ書く",
+      "done": false
+    },
+    {
+      "text": "決定を手伝い 2 名に共有する",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-e283x",
+  "due": "2026-10-03T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

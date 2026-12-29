@@ -1,0 +1,42 @@
+{
+  "id": "t-mz042",
+  "title": "持ち込み備品を全点回収しホールを原状配置に戻す",
+  "lane": "backlog",
+  "priority": 550,
+  "value": 4,
+  "effort": 3,
+  "labels": [
+    "d0-night",
+    "equipment",
+    "teardown"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-a4gsk",
+    "t-adkm9"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "入室直後にホール全景の写真を撮る",
+      "done": false
+    },
+    {
+      "text": "搬入リストをそのまま回収リストに転用する",
+      "done": false
+    },
+    {
+      "text": "忘れ物を1箇所に集めて写真を撮る",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-q1fp8",
+  "due": "2026-11-21T12:45:00Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

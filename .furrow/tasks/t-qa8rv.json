@@ -1,0 +1,42 @@
+{
+  "id": "t-qa8rv",
+  "title": "甲殻類抜きの差し替え皿を 2 品決めて工程表に載せる",
+  "lane": "backlog",
+  "priority": 260,
+  "value": 4,
+  "effort": 2,
+  "labels": [
+    "allergy",
+    "menu-variant",
+    "planning"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-7n9m4",
+    "t-cjsjj"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "差し替え 1 人分のまな板・器具の分離方法を決める",
+      "done": false
+    },
+    {
+      "text": "XO 醤・魚醤など甲殻類を含む調味料の有無を確認する",
+      "done": false
+    },
+    {
+      "text": "差し替え分の追加食材を [[t-jsyps]] の調達リストに足す",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-490ax",
+  "due": "2026-11-01T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

@@ -1,0 +1,57 @@
+{
+  "id": "t-gaa2f",
+  "title": "15:00 に鍵を受け取り 16:00 までに搬入と冷蔵格納を終える",
+  "lane": "backlog",
+  "priority": 720,
+  "value": 5,
+  "effort": 3,
+  "labels": [
+    "cand-a",
+    "d0-ops",
+    "keys",
+    "load-in"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-5spwb",
+    "t-7v528",
+    "t-a3w25",
+    "t-k46n9"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "鍵の受渡し方法と担当者連絡先を携帯に控える",
+      "done": false
+    },
+    {
+      "text": "要冷蔵・冷凍を最優先で運び入れる",
+      "done": false
+    },
+    {
+      "text": "[[t-k46n9]] のパッキングリストと突合して欠品を確定",
+      "done": false
+    },
+    {
+      "text": "冷蔵庫の庫内温度を1回記録",
+      "done": false
+    },
+    {
+      "text": "台車・クーラーボックスの返却時刻を確認",
+      "done": false
+    },
+    {
+      "text": "食洗機を空で 1 サイクル回す（15:00 着手・搬入と並行、1 巡の所要を実測する）",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-gq5he",
+  "due": "2026-11-21T07:00:00Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

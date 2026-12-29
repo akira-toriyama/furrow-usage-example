@@ -1,0 +1,34 @@
+{
+  "id": "t-4wx87",
+  "title": "調理風景のタイムラプス動画を撮る",
+  "lane": "icebox",
+  "priority": 170,
+  "value": 1,
+  "effort": 2,
+  "labels": [
+    "nice-to-have",
+    "photo"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-v97cf"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "三脚かスマホスタンドの要否を確認",
+      "done": false
+    },
+    {
+      "text": "厨房の電源とスマホの充電を確保",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-gq5he",
+  "meta": {}
+}

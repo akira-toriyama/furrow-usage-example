@@ -1,0 +1,47 @@
+{
+  "id": "t-kc2jg",
+  "title": "ソース 3 種を仕込んで冷蔵保存する",
+  "lane": "backlog",
+  "priority": 360,
+  "value": 4,
+  "effort": 3,
+  "labels": [
+    "batch-cook",
+    "refrigerated",
+    "sauce"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-dhcxe"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "塩は当日調整ぶんを残して薄めに止める",
+      "done": false
+    },
+    {
+      "text": "容器に品名と仕込み日を書く",
+      "done": false
+    },
+    {
+      "text": "乳化系は分離していないか翌日確認する",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-490ax",
+  "due": "2026-11-18T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {
+    "courses": [
+      "魚",
+      "肉",
+      "デザート"
+    ]
+  }
+}

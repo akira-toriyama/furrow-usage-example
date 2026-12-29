@@ -1,0 +1,38 @@
+{
+  "id": "t-2wg20",
+  "title": "鍵を返却して退出完了の確認を会場から取る",
+  "lane": "backlog",
+  "priority": 570,
+  "value": 5,
+  "effort": 1,
+  "labels": [
+    "d0-night",
+    "keys",
+    "venue-return"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-5spwb",
+    "t-gd2k0"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "返却方法と連絡先を当日朝に再確認する",
+      "done": false
+    },
+    {
+      "text": "返却した鍵の写真を撮って会場に送る",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-q1fp8",
+  "due": "2026-11-21T13:00:00Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

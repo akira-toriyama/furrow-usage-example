@@ -1,0 +1,44 @@
+{
+  "id": "t-5spwb",
+  "title": "鍵の受け取り・返却方法と入退館手順を書面で確定する",
+  "lane": "backlog",
+  "priority": 490,
+  "value": 4,
+  "effort": 1,
+  "labels": [
+    "key-handover",
+    "logistics"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-m0ed8"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "受取方法(キーボックス/手渡し/郵送)を確定する",
+      "done": false
+    },
+    {
+      "text": "受取可能時刻を確認する",
+      "done": false
+    },
+    {
+      "text": "返却方法と返却期限を確認する",
+      "done": false
+    },
+    {
+      "text": "鍵紛失時の連絡先を body に書く",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-e283x",
+  "due": "2026-10-22T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

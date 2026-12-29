@@ -1,0 +1,46 @@
+{
+  "id": "t-dhcxe",
+  "title": "出汁とスープストックを仕込んで小分け冷凍する",
+  "lane": "backlog",
+  "priority": 340,
+  "value": 5,
+  "effort": 3,
+  "labels": [
+    "batch-cook",
+    "freezing",
+    "stock"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-a3w25",
+    "t-fggfn"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "氷水で急冷してから冷凍する",
+      "done": false
+    },
+    {
+      "text": "容器に品名と仕込み日を書く",
+      "done": false
+    },
+    {
+      "text": "甲殻類系の出汁を別鍋・別容器に分ける",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-490ax",
+  "due": "2026-11-14T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {
+    "courses": [
+      "スープ"
+    ]
+  }
+}

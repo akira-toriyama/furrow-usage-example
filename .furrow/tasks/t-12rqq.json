@@ -1,0 +1,45 @@
+{
+  "id": "t-12rqq",
+  "title": "レシートを全件集計し予算80,000円との差額を確定する",
+  "lane": "backlog",
+  "priority": 600,
+  "value": 5,
+  "effort": 3,
+  "labels": [
+    "budget",
+    "money",
+    "receipts"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-a4gsk",
+    "t-cka1n",
+    "t-dwey3"
+  ],
+  "refs": [
+    "file:notes/receipts.md"
+  ],
+  "checklist": [
+    {
+      "text": "レシート封筒の枚数と集計行数を突合する",
+      "done": false
+    },
+    {
+      "text": "電子決済分の明細を保存する",
+      "done": false
+    },
+    {
+      "text": "立替者ごとに立替額を分けて書く",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-q1fp8",
+  "due": "2026-11-24T12:00:00Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

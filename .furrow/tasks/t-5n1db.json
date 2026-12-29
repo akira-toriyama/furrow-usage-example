@@ -1,0 +1,54 @@
+{
+  "id": "t-5n1db",
+  "title": "20:15 にデザートを出し 21:00 に解散をアナウンスする",
+  "lane": "backlog",
+  "priority": 830,
+  "value": 4,
+  "effort": 2,
+  "labels": [
+    "closing",
+    "guest",
+    "service"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-hrxqf",
+    "t-k142a"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "20:15 デザート",
+      "done": false
+    },
+    {
+      "text": "20:30 コーヒー・茶",
+      "done": false
+    },
+    {
+      "text": "20:50 に 21:00 解散を予告",
+      "done": false
+    },
+    {
+      "text": "忘れ物の呼びかけ",
+      "done": false
+    },
+    {
+      "text": "21:00 に厨房の洗い物を開始",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-gq5he",
+  "due": "2026-11-21T12:00:00Z",
+  "follows": "e-e283x",
+  "meta": {
+    "courses": [
+      "デザート"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "t-z4sj4",
+  "title": "次回開催の要否を判定して日程候補を3つ確定する",
+  "lane": "icebox",
+  "priority": 140,
+  "value": 2,
+  "effort": 1,
+  "labels": [
+    "next-time",
+    "recurring"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-60tn7"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "やる/やらないを言い切る",
+      "done": false
+    },
+    {
+      "text": "やるなら候補日を3つ書く",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-q1fp8",
+  "repeat": "FREQ=MONTHLY;INTERVAL=6",
+  "repeat_anchor": "2027-05-19T15:00:00Z",
+  "start": "2027-05-19T15:00:00Z",
+  "meta": {}
+}

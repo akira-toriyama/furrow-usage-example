@@ -1,0 +1,34 @@
+{
+  "id": "t-qt3nj",
+  "title": "5品それぞれにワインを1本ずつ合わせるペアリングを組む",
+  "lane": "icebox",
+  "priority": 110,
+  "value": 2,
+  "effort": 3,
+  "labels": [
+    "drinks",
+    "dropped"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-p0ry4"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "5本の合計金額を概算する",
+      "done": false
+    },
+    {
+      "text": "グラス数が足りるか [[t-x4d0p]] の食器数で確認する",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-2sexj",
+  "meta": {}
+}

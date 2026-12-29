@@ -1,0 +1,45 @@
+{
+  "id": "t-7m8z8",
+  "title": "会場費の確定額で食材・飲み物・消耗品の予算配分を引き直す",
+  "lane": "backlog",
+  "priority": 200,
+  "value": 4,
+  "effort": 1,
+  "labels": [
+    "blocked-by-venue",
+    "budget"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-1skyq",
+    "t-m0ed8"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "会場費の確定額（延長・清掃費込み）を書く",
+      "done": false
+    },
+    {
+      "text": "残額を食材・飲み物・消耗品に再配分する",
+      "done": false
+    },
+    {
+      "text": "食材枠で [[t-ns40m]] の献立が作れるか概算で当てる",
+      "done": false
+    },
+    {
+      "text": "足りない場合に削る候補を1つ決めておく",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-2sexj",
+  "due": "2026-10-17T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

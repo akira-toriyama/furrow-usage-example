@@ -1,0 +1,20 @@
+{
+  "id": "e-gq5he",
+  "title": "当日オペレーションを回す",
+  "goal": "17:30 着席から 21:00 解散までを事故なく回し切る",
+  "labels": [
+    "dayof",
+    "event"
+  ],
+  "meta": {
+    "slug": "dayof"
+  },
+  "created": "2026-12-29T00:07:01Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "deps": [
+    "e-490ax",
+    "e-e283x"
+  ],
+  "lane": "someday"
+}

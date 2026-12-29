@@ -1,0 +1,48 @@
+{
+  "id": "t-gd2k0",
+  "title": "原状回復チェックを写真付きで一巡して退出可にする",
+  "lane": "backlog",
+  "priority": 560,
+  "value": 5,
+  "effort": 2,
+  "labels": [
+    "deposit",
+    "teardown",
+    "venue-return"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-8tb39",
+    "t-kgscj",
+    "t-mz042",
+    "t-vx1md"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "コンロ・グリルの油汚れを落とす",
+      "done": false
+    },
+    {
+      "text": "排水口とゴミ受けを空にして洗う",
+      "done": false
+    },
+    {
+      "text": "オーブン庫内を拭く",
+      "done": false
+    },
+    {
+      "text": "項目ごとに退出時写真を撮る",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-q1fp8",
+  "due": "2026-11-21T12:55:00Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

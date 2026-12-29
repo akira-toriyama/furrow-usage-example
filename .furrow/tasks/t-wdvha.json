@@ -1,0 +1,45 @@
+{
+  "id": "t-wdvha",
+  "title": "支出済み額を集計して残予算を body に更新する",
+  "lane": "backlog",
+  "priority": 240,
+  "value": 3,
+  "effort": 1,
+  "labels": [
+    "budget",
+    "recurring"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-1skyq"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "今週のレシートを1行ずつ転記する",
+      "done": false
+    },
+    {
+      "text": "系統別（食材/飲み物/消耗品/会場）の合計を更新する",
+      "done": false
+    },
+    {
+      "text": "残額を計算する",
+      "done": false
+    },
+    {
+      "text": "枠を超えた系統があれば [[t-cka1n]] に持ち込む",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-2sexj",
+  "repeat": "FREQ=WEEKLY;UNTIL=20261121T235959Z;BYDAY=SA",
+  "repeat_anchor": "2026-10-16T15:00:00Z",
+  "start": "2026-10-16T15:00:00Z",
+  "meta": {}
+}

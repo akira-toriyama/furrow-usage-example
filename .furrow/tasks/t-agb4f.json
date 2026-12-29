@@ -1,0 +1,43 @@
+{
+  "id": "t-agb4f",
+  "title": "工程表と冷凍庫在庫を週次で突き合わせる",
+  "lane": "backlog",
+  "priority": 430,
+  "value": 3,
+  "effort": 1,
+  "labels": [
+    "recurring",
+    "review",
+    "schedule"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-fggfn",
+    "t-mxbd7"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "冷凍庫の中身と保存表を突き合わせる",
+      "done": false
+    },
+    {
+      "text": "遅れている工程を次週に再配置する",
+      "done": false
+    },
+    {
+      "text": "ずれた点を body に 1 行残す",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-490ax",
+  "repeat": "FREQ=WEEKLY;UNTIL=20261120T145959Z;BYDAY=SA",
+  "repeat_anchor": "2026-11-06T15:00:00Z",
+  "start": "2026-11-06T15:00:00Z",
+  "meta": {}
+}

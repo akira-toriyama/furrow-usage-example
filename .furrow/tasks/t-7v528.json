@@ -1,0 +1,41 @@
+{
+  "id": "t-7v528",
+  "title": "不足器具を借用・購入して手元に揃える",
+  "lane": "backlog",
+  "priority": 330,
+  "value": 3,
+  "effort": 2,
+  "labels": [
+    "equipment",
+    "procurement",
+    "waiting-inline"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-exmrb"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "借用品に持ち主名のテープを貼る",
+      "done": false
+    },
+    {
+      "text": "購入分の金額を body に追記する",
+      "done": false
+    },
+    {
+      "text": "自宅で一度出してサイズと動作を確認する",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-490ax",
+  "due": "2026-11-14T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

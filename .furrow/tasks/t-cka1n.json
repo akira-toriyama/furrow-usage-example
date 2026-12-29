@@ -1,0 +1,52 @@
+{
+  "id": "t-cka1n",
+  "title": "買い物リスト全品に単価見積りを入れて予算枠内に収める",
+  "lane": "backlog",
+  "priority": 230,
+  "value": 5,
+  "effort": 2,
+  "labels": [
+    "budget",
+    "shopping-list"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-6v5me",
+    "t-7m8z8",
+    "t-acgxa",
+    "t-jsyps",
+    "t-p0ry4"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "全品目に想定単価と小計を入れる",
+      "done": false
+    },
+    {
+      "text": "系統別の合計を [[t-7m8z8]] の枠と突き合わせる",
+      "done": false
+    },
+    {
+      "text": "超過している系統を名指しする",
+      "done": false
+    },
+    {
+      "text": "超過分を削る品目を決めて反映する",
+      "done": false
+    },
+    {
+      "text": "1人あたりの割り勘額を算出する",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-2sexj",
+  "due": "2026-11-11T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

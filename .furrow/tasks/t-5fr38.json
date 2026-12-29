@@ -1,0 +1,34 @@
+{
+  "id": "t-5fr38",
+  "title": "BGM プレイリストを作り当日 17:00 から流す",
+  "lane": "icebox",
+  "priority": 160,
+  "value": 2,
+  "effort": 1,
+  "labels": [
+    "ambience",
+    "nice-to-have"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-xf97v"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "会場のスピーカー有無を確認",
+      "done": false
+    },
+    {
+      "text": "Bluetooth スピーカーを持参するか決める",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-gq5he",
+  "meta": {}
+}

@@ -1,0 +1,44 @@
+{
+  "id": "t-60tn7",
+  "title": "次回への申し送りをA4一枚にまとめて保存する",
+  "lane": "backlog",
+  "priority": 680,
+  "value": 4,
+  "effort": 2,
+  "labels": [
+    "archive",
+    "handoff"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-58gft",
+    "t-q8rdm",
+    "t-vatyt"
+  ],
+  "refs": [
+    "file:notes/handoff.md"
+  ],
+  "checklist": [
+    {
+      "text": "各項目に「そのまま/変える」を必ず付ける",
+      "done": false
+    },
+    {
+      "text": "金額は実績値で書く",
+      "done": false
+    },
+    {
+      "text": "1枚に収まらない分は捨てる",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-q1fp8",
+  "due": "2026-12-05T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

@@ -1,0 +1,51 @@
+{
+  "id": "t-k142a",
+  "title": "19:00 に肉の火入れを開始し 19:30 に12皿を提供する",
+  "lane": "backlog",
+  "priority": 820,
+  "value": 5,
+  "effort": 4,
+  "labels": [
+    "cooking",
+    "main-dish",
+    "timeline"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-0hs73",
+    "t-802zw",
+    "t-a5w14"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "18:30 にオーブン予熱を開始",
+      "done": false
+    },
+    {
+      "text": "芯温計で仕上がりを確認",
+      "done": false
+    },
+    {
+      "text": "休ませている間に付け合わせと皿を温める",
+      "done": false
+    },
+    {
+      "text": "12皿を2人で同時に運ぶ合図を決める",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-gq5he",
+  "due": "2026-11-21T10:30:00Z",
+  "follows": "e-e283x",
+  "meta": {
+    "courses": [
+      "肉"
+    ]
+  }
+}

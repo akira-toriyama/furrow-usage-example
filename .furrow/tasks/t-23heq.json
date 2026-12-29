@@ -1,0 +1,46 @@
+{
+  "id": "t-23heq",
+  "title": "当日タイムテーブルを分刻みで作り手伝い 2 名に共有する",
+  "lane": "backlog",
+  "priority": 370,
+  "value": 5,
+  "effort": 3,
+  "labels": [
+    "day-of",
+    "handoff",
+    "timetable"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-mxbd7",
+    "t-tqfe2"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "洗い物の枠を 2 回入れる",
+      "done": false
+    },
+    {
+      "text": "写真撮影の枠を 1 回取る",
+      "done": false
+    },
+    {
+      "text": "共有後に出た質問を body に書き戻す",
+      "done": false
+    },
+    {
+      "text": "21:00 解散・22:00 完全撤収から逆算した最終行を入れる",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-490ax",
+  "due": "2026-11-18T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

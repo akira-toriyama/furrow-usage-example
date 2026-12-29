@@ -1,0 +1,43 @@
+{
+  "id": "t-vx1md",
+  "title": "食器と調理器具を全部洗って会場の所定位置に戻す",
+  "lane": "backlog",
+  "priority": 540,
+  "value": 4,
+  "effort": 4,
+  "labels": [
+    "cand-a",
+    "d0-night",
+    "dishes",
+    "teardown"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-a4gsk",
+    "t-adkm9"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "借用時の食器棚とコンロ周りを写真に撮る",
+      "done": false
+    },
+    {
+      "text": "食洗機の1巡時間を当日 15:40 までに実測する（[[t-gaa2f]] の空運転で計る）",
+      "done": false
+    },
+    {
+      "text": "割れ・欠けはその場で会場に連絡する",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-q1fp8",
+  "due": "2026-11-21T12:40:00Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

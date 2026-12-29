@@ -1,0 +1,43 @@
+{
+  "id": "t-fggfn",
+  "title": "品目別に真空・冷凍・冷蔵を決めた保存表を作る",
+  "lane": "backlog",
+  "priority": 280,
+  "value": 4,
+  "effort": 2,
+  "labels": [
+    "food-safety",
+    "planning",
+    "storage"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-mxbd7"
+  ],
+  "refs": [
+    "https://www.mhlw.go.jp/topics/syokuchu/kateide.html"
+  ],
+  "checklist": [
+    {
+      "text": "冷凍庫を空けて内寸と空き容量を実測する",
+      "done": false
+    },
+    {
+      "text": "解凍日を工程表に書き戻す",
+      "done": false
+    },
+    {
+      "text": "氷水で急冷が要る品目に印を付ける",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-490ax",
+  "due": "2026-11-07T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

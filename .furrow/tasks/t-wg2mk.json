@@ -1,0 +1,39 @@
+{
+  "id": "t-wg2mk",
+  "title": "敷金の返金入金を確認して会場との清算を閉じる",
+  "lane": "backlog",
+  "priority": 590,
+  "value": 4,
+  "effort": 1,
+  "labels": [
+    "deposit",
+    "money",
+    "venue-return"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-2wg20",
+    "t-gd2k0",
+    "t-m0ed8"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "契約書の返金期限と金額を控える",
+      "done": false
+    },
+    {
+      "text": "入金を口座明細で確認する",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-q1fp8",
+  "due": "2026-12-05T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

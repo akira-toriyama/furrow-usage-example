@@ -1,0 +1,46 @@
+{
+  "id": "t-802zw",
+  "title": "肉の火入れリハーサルを本番と同じ手順で行い所要時間を実測する",
+  "lane": "backlog",
+  "priority": 700,
+  "value": 4,
+  "effort": 3,
+  "labels": [
+    "cooking",
+    "rehearsal",
+    "timeline"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-x4d0p"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "予熱開始から提供までの分数をストップウォッチで計測",
+      "done": false
+    },
+    {
+      "text": "芯温と休ませ時間をメモ",
+      "done": false
+    },
+    {
+      "text": "1 回目の実測値を [[t-cr0hv]] の逆算表に反映",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-gq5he",
+  "repeat": "FREQ=WEEKLY;UNTIL=20261114T235959Z;BYDAY=SA",
+  "repeat_anchor": "2026-10-31T09:00:00Z",
+  "start": "2026-10-31T09:00:00Z",
+  "meta": {
+    "courses": [
+      "肉"
+    ]
+  }
+}

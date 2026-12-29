@@ -1,0 +1,19 @@
+{
+  "id": "e-490ax",
+  "title": "前日までの仕込みを終える",
+  "goal": "当日仕上げ以外の仕込みが終わり、運搬手段と当日タイムテーブルが用意できている",
+  "labels": [
+    "event",
+    "prep"
+  ],
+  "meta": {
+    "slug": "prep"
+  },
+  "created": "2026-12-29T00:07:01Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "deps": [
+    "e-2sexj"
+  ],
+  "lane": "someday"
+}

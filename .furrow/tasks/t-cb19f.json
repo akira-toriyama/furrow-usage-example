@@ -1,0 +1,40 @@
+{
+  "id": "t-cb19f",
+  "title": "手伝い2名から当日の入り時刻と担当の確定返信をもらう",
+  "lane": "waiting",
+  "priority": 130,
+  "value": 4,
+  "effort": 1,
+  "labels": [
+    "coordination",
+    "staff"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-jcd81"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "集合 14:45 で可否を確認",
+      "done": false
+    },
+    {
+      "text": "21:00 解散後の撤収（22:00 まで）に残れるか確認",
+      "done": false
+    },
+    {
+      "text": "当日連絡先の携帯番号を2名分控える",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-gq5he",
+  "due": "2026-11-14T12:00:00Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

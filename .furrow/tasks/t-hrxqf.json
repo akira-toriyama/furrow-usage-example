@@ -1,0 +1,46 @@
+{
+  "id": "t-hrxqf",
+  "title": "16:40 にデザートを仕上げて冷蔵保管に入れる",
+  "lane": "backlog",
+  "priority": 770,
+  "value": 4,
+  "effort": 3,
+  "labels": [
+    "cooking",
+    "d0-ops",
+    "dessert"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-a3w25",
+    "t-a5w14"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "盛り付け皿を先に冷やしておく",
+      "done": false
+    },
+    {
+      "text": "冷蔵庫の占有スペースをドリンクと奪い合わない配置にする",
+      "done": false
+    },
+    {
+      "text": "アレルギー対応が要る場合は別トレーで分離",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-gq5he",
+  "due": "2026-11-21T07:40:00Z",
+  "follows": "e-e283x",
+  "meta": {
+    "courses": [
+      "デザート"
+    ]
+  }
+}

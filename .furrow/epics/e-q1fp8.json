@@ -1,0 +1,19 @@
+{
+  "id": "e-q1fp8",
+  "title": "撤収・精算・振り返りを終える",
+  "goal": "22:00 撤収完了、精算と返金確認が済み、振り返りが board に残っている",
+  "labels": [
+    "event",
+    "wrap"
+  ],
+  "meta": {
+    "slug": "wrap"
+  },
+  "created": "2026-12-29T00:07:01Z",
+  "updated": "2026-12-29T00:07:01Z",
+  "closed": null,
+  "deps": [
+    "e-gq5he"
+  ],
+  "lane": "someday"
+}

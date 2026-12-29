@@ -1,0 +1,36 @@
+{
+  "id": "t-scpmb",
+  "title": "ゲスト12名と手伝い2名に礼状メッセージを送る",
+  "lane": "backlog",
+  "priority": 650,
+  "value": 3,
+  "effort": 1,
+  "labels": [
+    "guests",
+    "thanks"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-a4gsk"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "手伝い2名には具体的な作業名を挙げて礼を書く",
+      "done": false
+    },
+    {
+      "text": "精算の案内は礼状とは分けて送る",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-q1fp8",
+  "due": "2026-11-22T03:00:00Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

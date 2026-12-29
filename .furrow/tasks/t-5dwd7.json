@@ -1,0 +1,40 @@
+{
+  "id": "t-5dwd7",
+  "title": "当日写真を集約して共有アルバムのリンクを全員に配る",
+  "lane": "backlog",
+  "priority": 640,
+  "value": 3,
+  "effort": 2,
+  "labels": [
+    "guests",
+    "photos"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-a4gsk"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "当日中にアルバムを作ってリンクを配る",
+      "done": false
+    },
+    {
+      "text": "SNS 転載 NG の申告を記録する",
+      "done": false
+    },
+    {
+      "text": "料理5品の完成写真が揃っているか確認する",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-q1fp8",
+  "due": "2026-11-25T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

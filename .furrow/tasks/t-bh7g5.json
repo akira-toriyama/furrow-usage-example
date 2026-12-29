@@ -1,0 +1,42 @@
+{
+  "id": "t-bh7g5",
+  "title": "16:30 までに欠品分の買い出しを終えて厨房に戻る",
+  "lane": "backlog",
+  "priority": 750,
+  "value": 3,
+  "effort": 2,
+  "labels": [
+    "d0-ops",
+    "recovery",
+    "shopping"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-5vapt",
+    "t-gaa2f"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "欠品ゼロならその場で done にする",
+      "done": false
+    },
+    {
+      "text": "レシートを保管（wrap の精算用）",
+      "done": false
+    },
+    {
+      "text": "現金と交通系IC の残高を確認",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-gq5he",
+  "due": "2026-11-21T07:30:00Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

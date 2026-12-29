@@ -1,0 +1,44 @@
+{
+  "id": "t-kxmnr",
+  "title": "甲殻類アレルギー申告者に重症度と同一器具・油の可否を直接確認する",
+  "lane": "backlog",
+  "priority": 440,
+  "value": 5,
+  "effort": 1,
+  "labels": [
+    "dietary",
+    "risk"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-vpcxq"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "本人に電話または対面で聞く",
+      "done": false
+    },
+    {
+      "text": "重症度(接触/加熱蒸気/微量混入)を記録する",
+      "done": false
+    },
+    {
+      "text": "エピペン携行の有無を聞く",
+      "done": false
+    },
+    {
+      "text": "申告ゼロだった場合もその旨を申告表に書く",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-e283x",
+  "due": "2026-10-14T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

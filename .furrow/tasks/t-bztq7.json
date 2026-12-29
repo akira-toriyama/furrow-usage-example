@@ -1,0 +1,46 @@
+{
+  "id": "t-bztq7",
+  "title": "C 会場から見積書と設備回答を受領して比較表の C 列を埋める",
+  "lane": "waiting",
+  "priority": 100,
+  "value": 3,
+  "effort": 1,
+  "labels": [
+    "cand-a",
+    "cand-b",
+    "cand-c",
+    "external-wait",
+    "venue-selection"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-rxrwj"
+  ],
+  "refs": [
+    "https://c-kitchen.example/contact",
+    "file:notes/venue-compare.md:1"
+  ],
+  "checklist": [
+    {
+      "text": "9/22 18:00 時点で未着なら電話する",
+      "done": true
+    },
+    {
+      "text": "見積書 PDF を保存してパスを body に書く",
+      "done": false
+    },
+    {
+      "text": "設備 9 項目を C 列に転記する",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-e283x",
+  "follows": "e-e283x",
+  "start": "2026-09-22T09:00:00Z",
+  "meta": {}
+}

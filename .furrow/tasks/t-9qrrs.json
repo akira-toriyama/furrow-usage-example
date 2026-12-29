@@ -1,0 +1,52 @@
+{
+  "id": "t-9qrrs",
+  "title": "当日仕上げの火入れ料理を試作して逆算タイムラインを確定する",
+  "lane": "backlog",
+  "priority": 160,
+  "value": 5,
+  "effort": 3,
+  "labels": [
+    "recipe",
+    "test-cook"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-crsc4",
+    "t-e1zs1"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "本番と同じ火加減・同じ厚みで1人前を焼く",
+      "done": false
+    },
+    {
+      "text": "焼き時間と休ませ時間を実測して記録する",
+      "done": false
+    },
+    {
+      "text": "盛り付け1皿あたりの秒数を計る",
+      "done": false
+    },
+    {
+      "text": "15人分を同時に回した場合の所要を計算する",
+      "done": false
+    },
+    {
+      "text": "実測値を [[t-crsc4]] のレシピに書き戻す",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-2sexj",
+  "due": "2026-11-03T14:59:59Z",
+  "meta": {
+    "courses": [
+      "肉"
+    ]
+  }
+}

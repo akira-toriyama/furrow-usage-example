@@ -1,0 +1,55 @@
+{
+  "id": "t-cjsjj",
+  "title": "5 品の試作会を実施してレシピを 15 人分で確定する",
+  "lane": "backlog",
+  "priority": 250,
+  "value": 5,
+  "effort": 4,
+  "labels": [
+    "recipe",
+    "scaling",
+    "trial-cooking"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-js086",
+    "t-ns40m",
+    "t-x4d0p"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "2 人分の試作材料を買う",
+      "done": false
+    },
+    {
+      "text": "工程ごとの実測時間をレシピシートに書く",
+      "done": false
+    },
+    {
+      "text": "塩分は計量して決める（目分量にしない）",
+      "done": false
+    },
+    {
+      "text": "5 品の盛り付け写真を撮る",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-490ax",
+  "due": "2026-10-24T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {
+    "courses": [
+      "前菜",
+      "スープ",
+      "魚",
+      "肉",
+      "デザート"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "t-k46n9",
+  "title": "仕込み品にラベルを貼り搬入順に積載する",
+  "lane": "backlog",
+  "priority": 420,
+  "value": 5,
+  "effort": 3,
+  "labels": [
+    "labeling",
+    "logistics",
+    "packing"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-7v528",
+    "t-dhcxe",
+    "t-j0vsr",
+    "t-kc2jg",
+    "t-mz046",
+    "t-qspq9",
+    "t-shzvs"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "ラベルの記載 4 項目（品名/仕込み日/保存方法/皿番号）をそろえる",
+      "done": false
+    },
+    {
+      "text": "箱ごとに中身リストを外側に貼る",
+      "done": false
+    },
+    {
+      "text": "保冷剤が凍っているか確認する",
+      "done": false
+    },
+    {
+      "text": "当日朝にクーラーボックスへ移す品を一覧にする",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-490ax",
+  "due": "2026-11-20T13:00:00Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

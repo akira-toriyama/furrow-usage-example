@@ -1,0 +1,50 @@
+{
+  "id": "t-ffrfr",
+  "title": "16:00 までに12名分のテーブルセッティングとドリンク冷却を終える",
+  "lane": "backlog",
+  "priority": 780,
+  "value": 4,
+  "effort": 3,
+  "labels": [
+    "drinks",
+    "front-of-house",
+    "setup"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-7n9m4",
+    "t-xf97v"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "食器・カトラリーを5品分数えて不足を確認",
+      "done": false
+    },
+    {
+      "text": "グラスは15名分＋予備",
+      "done": false
+    },
+    {
+      "text": "持ち込み酒の可否と保管場所を会場規定で確認",
+      "done": false
+    },
+    {
+      "text": "ノンアルコールを最低1種用意",
+      "done": false
+    },
+    {
+      "text": "アレルギー申告者の席を厨房側に配置",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-gq5he",
+  "due": "2026-11-21T07:00:00Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

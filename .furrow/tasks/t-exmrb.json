@@ -1,0 +1,42 @@
+{
+  "id": "t-exmrb",
+  "title": "会場設備との差分から器具持ち込みリストを確定する",
+  "lane": "backlog",
+  "priority": 300,
+  "value": 4,
+  "effort": 2,
+  "labels": [
+    "checklist",
+    "equipment",
+    "venue-dependent"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-mxbd7",
+    "t-xf97v"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "バット・シノワ・芯温計・トング・まな板の必要数を数える",
+      "done": false
+    },
+    {
+      "text": "食洗機の有無で洗い物計画を分岐させる",
+      "done": false
+    },
+    {
+      "text": "ゴミの持ち帰り規定を確認してゴミ袋の数を決める",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-490ax",
+  "due": "2026-11-09T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}

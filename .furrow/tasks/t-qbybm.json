@@ -1,0 +1,39 @@
+{
+  "id": "t-qbybm",
+  "title": "仕込みの実測時間と歩留まりを記録に残す",
+  "lane": "icebox",
+  "priority": 120,
+  "value": 2,
+  "effort": 2,
+  "labels": [
+    "measurement",
+    "next-time",
+    "retro"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-k46n9"
+  ],
+  "refs": [],
+  "checklist": [
+    {
+      "text": "各仕込み task の実作業時間を転記する",
+      "done": false
+    },
+    {
+      "text": "廃棄した食材と量を書く",
+      "done": false
+    },
+    {
+      "text": "見積もり effort と実測のずれを 1 行で書く",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-490ax",
+  "meta": {}
+}

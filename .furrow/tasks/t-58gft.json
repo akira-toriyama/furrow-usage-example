@@ -1,0 +1,43 @@
+{
+  "id": "t-58gft",
+  "title": "5品のレシピと工程表を実績値に直してアーカイブする",
+  "lane": "backlog",
+  "priority": 670,
+  "value": 4,
+  "effort": 3,
+  "labels": [
+    "archive",
+    "recipes"
+  ],
+  "repos": [
+    "akira-toriyama/furrow-usage-example"
+  ],
+  "deps": [
+    "t-5n1db",
+    "t-crsc4"
+  ],
+  "refs": [
+    "file:notes/recipes.md"
+  ],
+  "checklist": [
+    {
+      "text": "5品すべてに実測の所要時間を入れる",
+      "done": false
+    },
+    {
+      "text": "会場設備の制約(コンロ口数/オーブン)を各レシピに注記する",
+      "done": false
+    },
+    {
+      "text": "作り直すなら変える点を1品1行で書く",
+      "done": false
+    }
+  ],
+  "created": "2026-12-29T00:07:02Z",
+  "updated": "2026-12-29T00:07:02Z",
+  "closed": null,
+  "epic": "e-q1fp8",
+  "due": "2026-12-01T14:59:59Z",
+  "follows": "e-e283x",
+  "meta": {}
+}
