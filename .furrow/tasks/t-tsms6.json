@@ -40,5 +40,6 @@
   "closed": null,
   "epic": "e-7d5r4",
   "due": "2026-10-17T14:59:59Z",
-  "follows": "e-1rxdr"
+  "follows": "e-1rxdr",
+  "meta": {}
 }

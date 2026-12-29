@@ -2,13 +2,9 @@
   "id": "e-7d5r4",
   "title": "献立と調達計画を確定する",
   "goal": "5 品の献立と数量・発注先・予算が確定し、買い物リストが出ている",
-  "active": false,
   "labels": [
     "event",
     "menu"
-  ],
-  "repos": [
-    "akira-toriyama/furrow-usage-example"
   ],
   "meta": {
     "slug": "menu"
@@ -19,6 +15,5 @@
   "deps": [
     "e-1rxdr"
   ],
-  "standing": false,
-  "pinned": false
+  "lane": "someday"
 }

@@ -2,13 +2,9 @@
   "id": "e-gx6nj",
   "title": "当日オペレーションを回す",
   "goal": "17:30 着席から 21:00 解散までを事故なく回し切る",
-  "active": false,
   "labels": [
     "dayof",
     "event"
-  ],
-  "repos": [
-    "akira-toriyama/furrow-usage-example"
   ],
   "meta": {
     "slug": "dayof"
@@ -20,6 +16,5 @@
     "e-1rxdr",
     "e-30t1m"
   ],
-  "standing": false,
-  "pinned": false
+  "lane": "someday"
 }

@@ -2,13 +2,9 @@
   "id": "e-m7fnh",
   "title": "撤収・精算・振り返りを終える",
   "goal": "22:00 撤収完了、精算と返金確認が済み、振り返りが board に残っている",
-  "active": false,
   "labels": [
     "event",
     "wrap"
-  ],
-  "repos": [
-    "akira-toriyama/furrow-usage-example"
   ],
   "meta": {
     "slug": "wrap"
@@ -19,6 +15,5 @@
   "deps": [
     "e-gx6nj"
   ],
-  "standing": false,
-  "pinned": false
+  "lane": "someday"
 }

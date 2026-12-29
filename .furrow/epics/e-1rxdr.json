@@ -2,13 +2,9 @@
   "id": "e-1rxdr",
   "title": "会場と日程を確定する",
   "goal": "会場を本予約し、設備インベントリ・出欠・アレルギー申告が出そろっている",
-  "active": true,
   "labels": [
     "event",
     "venue"
-  ],
-  "repos": [
-    "akira-toriyama/furrow-usage-example"
   ],
   "meta": {
     "slug": "venue"
@@ -17,8 +13,7 @@
   "updated": "2026-12-12T13:38:00Z",
   "closed": null,
   "deps": [],
-  "standing": false,
-  "pinned": false,
   "anchor": "2026-11-21",
-  "activated": "2026-09-25T08:42:00Z"
+  "activated": "2026-09-25T08:42:00Z",
+  "lane": "active"
 }

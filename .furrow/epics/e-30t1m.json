@@ -2,13 +2,9 @@
   "id": "e-30t1m",
   "title": "前日までの仕込みを終える",
   "goal": "当日仕上げ以外の仕込みが終わり、運搬手段と当日タイムテーブルが用意できている",
-  "active": false,
   "labels": [
     "event",
     "prep"
-  ],
-  "repos": [
-    "akira-toriyama/furrow-usage-example"
   ],
   "meta": {
     "slug": "prep"
@@ -19,6 +15,5 @@
   "deps": [
     "e-7d5r4"
   ],
-  "standing": false,
-  "pinned": false
+  "lane": "someday"
 }

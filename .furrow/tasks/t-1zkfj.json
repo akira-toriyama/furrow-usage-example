@@ -32,5 +32,6 @@
   "epic": "e-m7fnh",
   "due": "2027-05-20T14:59:59Z",
   "repeat": "FREQ=MONTHLY;INTERVAL=6",
-  "repeat_anchor": "2027-05-20T14:59:59Z"
+  "repeat_anchor": "2027-05-20T14:59:59Z",
+  "meta": {}
 }

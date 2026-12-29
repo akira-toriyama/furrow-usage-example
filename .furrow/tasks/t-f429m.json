@@ -38,5 +38,6 @@
   "epic": "e-30t1m",
   "due": "2026-11-07T14:59:59Z",
   "repeat": "FREQ=WEEKLY;UNTIL=20261120T235959Z;BYDAY=SA",
-  "repeat_anchor": "2026-11-07T14:59:59Z"
+  "repeat_anchor": "2026-11-07T14:59:59Z",
+  "meta": {}
 }
