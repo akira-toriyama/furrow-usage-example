@@ -10,21 +10,22 @@ session is in. Every command's contract is `furrow <cmd> --help`.
 ## The pick
 
 - Pick in this order: a `ready` task overdue (lint's `due-overdue`), then a
-  `ready` task due today (`due-today`), then the task already in
-  `in-progress`, then `next`'s first row. An operator's request outranks
-  this order.
+  `ready` task due today (`due-today`) or a `ready` repeating one whose
+  `start` is today (`start-passed`), then the task already in `in-progress`,
+  then `next`'s first row. An operator's request outranks this order.
 - `priority` is lower-is-sooner, and inside one tier it is the tie-break —
   not how long a task has been overdue.
-- An overdue repeating task is a lapsed occurrence, not today's work: it
-  runs on its next scheduled day, its due is not pushed to clear the lint,
-  and a reschedule moves that one's `UNTIL` alone — its due stays where it
-  lapsed. This covers the LAPSED occurrence only; for a repeat that has not
-  lapsed see "The event date moves".
-- The due band spans every epic, so the pick is taken wherever it sits —
-  never `epic activate` to reach it — and an epic's `deps` order the epics,
-  not their tasks: a task with no unmet dep is workable whatever its epic
-  waits on.
-- A `waiting` row is never the pick (its due is a chase date, below).
+- A repeating task carries a `start`, the day it is done, and no `due`. One
+  whose `start` was on an earlier day (`start-passed` too) is a lapsed
+  occurrence, not today's work: it runs on its next scheduled day, its start
+  is not pushed to clear the lint, and a reschedule moves that one's `UNTIL`
+  alone — its start stays where it lapsed. This covers the LAPSED occurrence
+  only; for a repeat that has not lapsed see "The event date moves".
+- The due and start-passed bands span every epic, so the pick is taken
+  wherever it sits — never `epic move <epic> active` to reach it — and an
+  epic's `deps` order the epics, not their tasks: a task with no unmet dep is
+  workable whatever its epic waits on.
+- A `waiting` row is never the pick (its `start` is a chase date, below).
 
 ## One task in flight
 
@@ -39,10 +40,10 @@ session is in. Every command's contract is `furrow <cmd> --help`.
   then `set --lane ready`; it is never left open beside the new one, and it
   is resumed — its lane restored, no work implied — once the new one
   closes.
-- A session owes only its pick: `due-overdue` on tasks it did not take (a
-  `waiting` chase, a lapsed repeat) stays, is named in the closing read, and
-  is never snoozed to clear it (a reschedule that moves every derived due is
-  not a snooze).
+- A session owes only its pick: `due-overdue` and `start-passed` on tasks it
+  did not take (a `waiting` chase, a lapsed repeat) stay, are named in the
+  closing read, and are never snoozed to clear them (a reschedule that moves
+  every derived date is not a snooze).
 
 ## Deps, handoffs, promotion
 
@@ -76,10 +77,10 @@ session is in. Every command's contract is `furrow <cmd> --help`.
 ## A done task
 
 - A done task's body is history: never rewrite it, never append to it, and
-  its title, due and 結果 stay as written; its labels and refs are not
+  its title, dates and 結果 stay as written; its labels and refs are not
   history (a drop takes `cand-x` off a done task too).
 - Redo work is a new task with a dep on the one it replaces: it inherits
-  that task's epic, labels and body template, its due is the replaced task's
+  that task's epic, labels and body template, its date is the replaced task's
   D-N re-derived — or today, when that date is already past — and one redo
   covers every recipient of the thing it redoes (one re-inquiry to A, B and
   C, not three).
@@ -87,8 +88,10 @@ session is in. Every command's contract is `furrow <cmd> --help`.
 ## `waiting`, and a reply that arrives
 
 - `waiting` is a terminal lane: its task stays off `next` until you move
-  it, and its due is the chase date. `due-overdue` there means "chase or
-  escalate", not "do it".
+  it. Its `start` is the chase date: `start-passed` there means "chase or
+  escalate", not "begin it". Its `due` is the day the wait has to be over:
+  `due-overdue` there means "take the way out its 次の一手 names", not "do
+  it".
 - A close may come straight from `waiting`; `in-progress` is only for work
   you are doing.
 - Before filing an answer, read the decision task's 前提: the knockout
@@ -121,8 +124,8 @@ session is in. Every command's contract is `furrow <cmd> --help`.
   survivor the decision task records only whether that one is acceptable.
 - A drop — whatever the operator calls it: 落とす, 処分, dispose — rewrites
   every `ls --all -l cand-x` task in place — retitle, reword, note; never
-  remove or icebox — and takes `cand-x` off each task as that task's last
-  write (before `done` on a task the drop closes), so `ls --all -l cand-x`
+  remove, `icebox` or `bin` — and takes `cand-x` off each task as that task's
+  last write (before `done` on a task the drop closes), so `ls --all -l cand-x`
   coming back empty is the check that the drop is complete.
 - The task keeps its scope unless the population its title counts has
   changed (候補 3 件 → 2 件): then `furrow set --title` plus the same note —
@@ -145,8 +148,8 @@ session is in. Every command's contract is `furrow <cmd> --help`.
 - `ls --all -l cand-x` is the rewrite set; the tasks whose 前提 merely
   names the candidate are found with `grep -l` over `.furrow/bodies` (a
   one-letter name is not searchable) and get only that 前提 retired.
-- A drop never moves a due: a chase date on a task it rewrites stays as it
-  is, and a due that belonged only to the dropped member is named in the
+- A drop never moves a date: a chase date on a task it rewrites stays as it
+  is, and a date that belonged only to the dropped member is named in the
   note.
 
 ## The event date moves
@@ -154,18 +157,20 @@ session is in. Every command's contract is `furrow <cmd> --help`.
 - The event date lives in ONE place: the venue epic's `anchor` field
   (`furrow epic show 会場 --json | jq -r .anchor` — `会場` is a unique title
   substring; ids change on every regeneration, titles do not).
-- Every due that follows it carries `follows: <the venue epic>`, so the two
-  sets are selectors rather than prose: `-q follows:<epic>` is the derived
-  set, `-q 'has:due no:follows'` the dates the other side or the calendar
-  fixed — a venue's application or payment deadline, a booked appointment, a
-  slot chosen because the day is a public holiday. Those carry no `follows`
-  and a reschedule leaves them where they are (a task to confirm one with the
-  other side, not a shift, is what moves it). A done task's due is history
-  (above) and stays. A repeating task carries no `follows` either — a
-  series runs from `repeat_anchor` — so a reschedule moves one BY HAND: its
-  due and its rule's `UNTIL` both shift by the same delta as the day.
-  Leaving those dues put inverts their dep edges, and `due-inversion` only
-  reports that after the fact.
+- Every task whose `start` or `due` follows it carries `follows: <the venue
+  epic>`, so the sets are selectors rather than prose: `-q follows:<epic>` is
+  the derived set, `-q 'has:due no:follows'` the dates the other side or the
+  calendar fixed — a venue's application or payment deadline, a booked
+  appointment, a slot chosen because the day is a public holiday. Those carry
+  no `follows` and a reschedule leaves them where they are (a task to confirm
+  one with the other side, not a shift, is what moves it). A done task's
+  dates are history (above) and stay.
+- A repeating task carries no `follows` either — a series runs from
+  `repeat_anchor` — so a reschedule moves each of `-q has:repeat` BY HAND:
+  its `start` and its rule's `UNTIL` both shift by the same delta as the day,
+  in one write (`furrow set <id> --start <date> --repeat '<rule>'`); a lapsed
+  one takes `--repeat` alone ("The pick"). No lint code names a series left
+  behind: `due-inversion` compares dues, and a series has none.
 - The body still marks a fixed date with a line beginning `固定:` (the word
   alone is also a verb; only the line prefix is the marker). That line is
   now an EXPLANATION for the reader, not the mechanism — the absent
@@ -175,10 +180,10 @@ session is in. Every command's contract is `furrow <cmd> --help`.
 - A date in 待ち先, 現状 or 結果 is a log of something that happened and
   never moves; a date in 次の一手, 前提 or 完了条件 is derived.
 - A reschedule is `furrow epic set 会場 --anchor <the new day>`: it previews
-  every follower's due old → new, applies on `--yes` in one write, and is a
-  no-op on the same day again. It moves no prose, so the body lines and
-  checklist rows that spell a derived date are still rewritten by hand
-  (`edit --body`, `check --reword`), and a candidate dropped for a
+  every follower's `start` and `due` old → new, applies on `--yes` in one
+  write, and is a no-op on the same day again. It moves no prose, so the
+  body lines and checklist rows that spell a derived date are still rewritten
+  by hand (`edit --body`, `check --reword`), and a candidate dropped for a
   date-specific reason is re-checked (one that also fails a knockout stays
   out).
 

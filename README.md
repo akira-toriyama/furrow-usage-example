@@ -21,10 +21,10 @@ waits, and a recurring task. The dinner is fictional; the board is not.
    logs name the rows. Read them to see where a real board trips an
    agent, and what removed each trip.
 2. **How an epic with a dependency graph is assembled.** The tasks carry
-   `value`, `effort`, `due`, checklists and cross-epic deps; building them
-   one `furrow add` at a time took a hand-kept key-to-id table, which is
-   why `furrow add --batch` exists. The board's own source file in that
-   format is the next measurement (see the results table).
+   `value`, `effort`, `start` or `due`, checklists and cross-epic deps;
+   building them one `furrow add` at a time took a hand-kept key-to-id
+   table, which is why `furrow add --batch` exists. The board's own source
+   file in that format is the next measurement (see the results table).
 
 ## Using it
 

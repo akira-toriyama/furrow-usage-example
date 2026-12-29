@@ -2,8 +2,8 @@
 
 The board's source, in the shape `furrow add --batch` reads: one task per
 line in `tasks.ndjson`, one epic per line in `epics.ndjson` (epics are
-created first with `furrow epic add` / `epic set --add-dep`; `--batch`
-resolves the `epic` field by title). Keys are readable slugs
+created first with `furrow epic add` / `epic set --add-dep` / `epic move`;
+`--batch` resolves the `epic` field by title). Keys are readable slugs
 (`venue-quote-c`); a `[[key]]` in a body, title, or checklist item and a
 key in `deps` become
 the minted id when the batch runs, so the file is the whole dependency
