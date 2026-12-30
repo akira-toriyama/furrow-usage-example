@@ -94,6 +94,10 @@ session is in. Every command's contract is `furrow <cmd> --help`.
   it".
 - A close may come straight from `waiting`; `in-progress` is only for work
   you are doing.
+- `dep-parked` naming a dep in `waiting` reports a reply that has not
+  arrived, not a defect: the dep closes from `waiting` when the reply lands,
+  so run neither command the finding offers (`furrow move` to an open lane,
+  `furrow set --rm-dep`).
 - Before filing an answer, read the decision task's 前提: the knockout
   conditions live there and nowhere else.
 - A reply that answers part of what was asked closes the task that asked
